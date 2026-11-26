@@ -1,5 +1,12 @@
 <!doctype html>
 <html lang="en"><head>
+  <!-- Only HushFlow content links use the sharing fallback; all other 404 content is preserved. -->
+  <script>
+    // Run before the original 404's external styles/fonts; offline fonts must not delay this redirect.
+    if(/^\/hushflow\/track\/[A-Za-z0-9_-]{11}$/.test(location.pathname) || /^\/hushflow\/playlist\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(location.pathname))
+      location.replace('/hushflow/share/?path='+encodeURIComponent(location.pathname));
+  </script>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta
