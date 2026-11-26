@@ -2,9 +2,15 @@
 <html lang="en"><head>
   <!-- Only HushFlow content links use the sharing fallback; all other 404 content is preserved. -->
   <script>
-    // Run before the original 404's external styles/fonts; offline fonts must not delay this redirect.
-    if(/^\/hushflow\/track\/[A-Za-z0-9_-]{11}$/.test(location.pathname) || /^\/hushflow\/playlist\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(location.pathname))
-      location.replace('/hushflow/share/?path='+encodeURIComponent(location.pathname));
+    // Verified App Links open installed compatible apps before reaching this website.
+    const track=/^\/hushflow\/track\/([A-Za-z0-9_-]{11})$/.exec(location.pathname);
+    const playlist=/^\/hushflow\/playlist\/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/.exec(location.pathname);
+    if(track||playlist) {
+      const referrer=(track?'hf_track=':'hf_playlist=')+(track||playlist)[1];
+      location.replace(/Android/i.test(navigator.userAgent)
+        ? 'https://play.google.com/store/apps/details?id=com.tasfin.hushflow&referrer='+encodeURIComponent(referrer)
+        : '/hushflow/share/?path='+encodeURIComponent(location.pathname));
+    }
   </script>
 
   <meta charset="UTF-8" />
