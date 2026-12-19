@@ -3,7 +3,7 @@
 
   <url>
     <loc>https://nextflow-apps.com/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
 
   <url>
@@ -145,4 +145,11 @@
     <lastmod>2026-10-20</lastmod>
   </url>
 
+  <url><loc>https://nextflow-apps.com/porai/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://nextflow-apps.com/porai/terms.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://nextflow-apps.com/porai/privacy-policy.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://nextflow-apps.com/porai/refund-policy.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://nextflow-apps.com/porai/safety-policy.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://nextflow-apps.com/porai/data-deletion.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://nextflow-apps.com/porai/support.html</loc><lastmod>2026-12-19</lastmod></url>
 </urlset>

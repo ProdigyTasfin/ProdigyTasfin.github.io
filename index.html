@@ -11,7 +11,7 @@
   <title>NextFlow Apps | Technology That Respects Your Attention</title>
   <meta
     name="description"
-    content="Independent Android apps for listening, focus, digital wellbeing and family care. Explore HushFlow, Noctra, Temvica and Salvera in development."
+    content="Independent Android apps for listening, focus, digital wellbeing and family care. Explore HushFlow, Noctra, Temvica and Porai, a Bangladesh-only tuition marketplace in development."
   />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#ffffff" />
@@ -24,7 +24,7 @@
   <meta property="og:title" content="NextFlow Apps | Technology That Respects Your Attention" />
   <meta
     property="og:description"
-    content="Thoughtful Android tools from NextFlow Apps: HushFlow, Noctra, Temvica and Salvera, a medication and family care app in development."
+    content="Thoughtful Android tools from NextFlow Apps: HushFlow, Noctra, Temvica and Porai, our upcoming Bangladesh-only tuition management marketplace. Salvera development is paused."
   />
   <meta property="og:url" content="https://nextflow-apps.com/" />
   <meta property="og:site_name" content="NextFlow Apps" />
@@ -34,7 +34,7 @@
   <meta name="twitter:title" content="NextFlow Apps | Technology That Respects Your Attention" />
   <meta
     name="twitter:description"
-    content="Thoughtful Android tools from NextFlow Apps: HushFlow, Noctra, Temvica and Salvera, a medication and family care app in development."
+    content="Thoughtful Android tools from NextFlow Apps: HushFlow, Noctra, Temvica and Porai, our upcoming Bangladesh-only tuition management marketplace. Salvera development is paused."
   />
   <meta name="twitter:image" content="https://play-lh.googleusercontent.com/lvFkWLsizysi67XgOj8trYQFjJnMq87RYXSAXNzyc6sT3pG9cLYKr8G3yX2s__RmFw=w7680-h4320-rw" />
   <meta name="twitter:image:alt" content="NextFlow Apps brand banner" />
@@ -51,7 +51,7 @@
   "name": "NextFlow Apps",
   "url": "https://nextflow-apps.com/",
   "logo": "https://play-lh.googleusercontent.com/6WnXZqXM-VVJLyX_THGoTLeQNs9bMKT9j6-U01e1HbqCGkWukRmtyoFuRF9AQxxjdQ=s188-rw",
-  "description": "NextFlow Apps builds independent Android tools: HushFlow, Noctra, Temvica and Salvera, a medication management and family care app in development.",
+  "description": "NextFlow Apps builds independent Android tools: HushFlow, Noctra, Temvica and Porai, our planned Bangladesh-only tuition management marketplace. Salvera development is paused.",
   "email": "support@nextflow-apps.com",
   "sameAs": [
     "https://www.instagram.com/nextflow_apps/",
@@ -100,11 +100,17 @@
     {
       "@type": "ListItem",
       "position": 4,
+      "name": "Porai",
+      "url": "https://nextflow-apps.com/porai/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
       "name": "Salvera",
       "url": "https://nextflow-apps.com/salvera/"
     }
   ],
-  "numberOfItems": 4
+  "numberOfItems": 5
 }
 </script>
 
@@ -1139,6 +1145,7 @@
   <link rel="stylesheet" href="/assets/css/site-ui.css" />
   <link rel="stylesheet" href="/assets/css/premium.css" />
   <link rel="stylesheet" href="/assets/css/product-pages.css" />
+  <style>@media(min-width:901px){.page-home .porai-feature-card{grid-column:1/-1}}.porai-feature-card .product-desc{max-width:780px}</style>
   <meta property="og:image" content="https://play-lh.googleusercontent.com/6WnXZqXM-VVJLyX_THGoTLeQNs9bMKT9j6-U01e1HbqCGkWukRmtyoFuRF9AQxxjdQ=s188-rw" />
   <meta property="og:image:alt" content="NextFlow Apps official logo" />
 </head>
@@ -1166,7 +1173,7 @@
         <a href="/articles/">Articles</a>
         <a href="/partnerships.html">Partners</a>
         <a href="/support.html">Support</a>
-        <a href="/salvera/">Salvera</a>
+        <a href="/porai/">Porai</a>
       </nav>
       <div class="nav-tools">
         <details class="theme-menu" data-theme-menu hidden>
@@ -1197,10 +1204,10 @@
         <div class="fade-in-up">
           <span class="eyebrow"><span class="dot" aria-hidden="true"></span> NextFlow Apps</span>
           <h1 id="hero-heading">Technology that respects your <span class="hero-emphasis">attention.</span></h1>
-          <p class="lead">We build focused Android tools for listening, digital boundaries, study and family care. Explore HushFlow, Noctra and Temvica, alongside Salvera, our medication management app in development.</p>
+          <p class="lead">We build focused Android tools for listening, digital boundaries and study. Our newest project is Porai (পড়াই), a tuition management marketplace designed exclusively for Bangladesh.</p>
           <div class="actions">
             <a class="btn primary" href="#products">Explore our products</a>
-            <a class="btn" href="#mission">Why we build</a>
+            <a class="btn" href="/porai/">Meet Porai (পড়াই)</a>
           </div>
           <p class="trust"><span>Independent by design</span><span>Made for Android</span><span>Free to try</span></p>
         </div>
@@ -1213,7 +1220,7 @@
             <button type="button" data-goal="focus" aria-pressed="false">Focus</button>
             <button type="button" data-goal="listen" aria-pressed="true">Listening</button>
             <button type="button" data-goal="protect" aria-pressed="false">Better habits</button>
-          <button type="button" data-goal="care" aria-pressed="false">Family care</button></div>
+          <button type="button" data-goal="tuition" aria-pressed="false">Tuition</button></div>
           <div class="finder-scene" aria-hidden="true"><div class="focus-ring"><span data-finder-symbol><svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 18V5l11-2v13M9 8l11-2M9 18c0 1.7-1.3 3-3 3s-3-1.3-3-3 1.3-3 3-3 3 1.3 3 3Zm11-2c0 1.7-1.3 3-3 3s-3-1.3-3-3 1.3-3 3-3 3 1.3 3 3Z" /></svg></span><small data-finder-caption>LISTEN ON YOUR TERMS</small></div><span class="scene-label">A calmer digital day</span></div>
           <div class="finder-recommendation" aria-live="polite" aria-atomic="true">
             <span class="finder-app" data-finder-app>HushFlow</span>
@@ -1232,11 +1239,24 @@
       <div class="container">
         <div class="section-head fade-in-up">
           <span class="eyebrow"><span class="dot" aria-hidden="true"></span> Products</span>
-          <h2 id="products-heading">What we've built so far.</h2>
+          <h2 id="products-heading">Our products and projects.</h2>
           <p class="section-intro">Different problems. Same standard: make something genuinely useful.</p>
         </div>
 
         <div class="product-grid">
+          <!-- Porai -->
+          <article class="product-card porai-feature-card fade-in-up" aria-labelledby="product-porai" style="border-color:#b18a3b;">
+            <div class="product-header">
+              <img class="app-logo" src="/assets/porai/brand-logo.webp" width="96" height="96" alt="Porai open-book app icon" loading="lazy" decoding="async" />
+              <div><p class="product-kicker">Education · Bangladesh only</p><h3 id="product-porai" class="product-name">Porai (পড়াই)</h3></div>
+            </div>
+            <p class="product-tagline">More than finding a tutor.</p>
+            <p class="product-desc">A planned tuition management marketplace connecting guardians and tutors, from local discovery and direct negotiation to agreements, class tracking and fair settlements.</p>
+            <span class="eyebrow">Coming soon · Android</span>
+            <div class="product-foot"><a class="btn primary" href="/porai/">Explore Porai →</a><a class="play-link" href="/porai/#join">Join the waitlist</a></div>
+          </article>
+
+
 
           <!-- HushFlow -->
           <article class="product-card fade-in-up delay-1" aria-labelledby="product-hushflow">
@@ -1296,8 +1316,8 @@
               <div><p class="product-kicker">Care</p><h3 id="product-salvera" class="product-name">Salvera</h3></div>
             </div>
             <p class="product-tagline">Medication routines, shared with care.</p>
-            <p class="product-desc">Manage medications, plan refills, and stay connected with people you care for. An Android medication management and family care app in development.</p>
-            <span class="eyebrow">In development</span>
+            <p class="product-desc">A medication management and family care concept. Development is paused; no team or independent contributor is currently working on Salvera.</p>
+            <span class="eyebrow">Development paused</span>
             <div class="product-foot"><a class="btn primary" href="/salvera/">Learn more about Salvera →</a><a class="play-link" href="/salvera/support.html">Contact support</a></div>
           </article>
 
@@ -1411,7 +1431,7 @@
           </div>
           <div class="meta-row">
             <span class="meta-label">Products</span>
-            <span class="meta-value">HushFlow · Noctra · Temvica · Salvera</span>
+            <span class="meta-value">HushFlow · Noctra · Temvica · Porai · Salvera (paused)</span>
           </div>
           <div class="meta-row">
             <span class="meta-label">Contact</span>
@@ -1428,7 +1448,7 @@
       <div class="container-narrow next-inner fade-in-up">
         <span class="eyebrow"><span class="dot" aria-hidden="true"></span> What's next</span>
         <h2 id="next-heading">Still building.</h2>
-        <p>HushFlow, Noctra, Temvica and Salvera are part of the same commitment: useful tools for everyday needs.</p>
+        <p>Our development focus is now Porai. HushFlow, Noctra and Temvica remain available as before. Salvera is paused, with no active independent or team development.</p>
         <p>We expect NextFlow Apps to keep exploring problems where thoughtful software can make someone's day, work, learning, or life a little better — not just in the areas we build in today.</p>
       </div>
     </section>
@@ -1446,7 +1466,7 @@
         <div class="faq-grid">
           <details>
             <summary>What is NextFlow Apps?</summary>
-            <p>NextFlow Apps is a small independent team building thoughtful, accessible software for real human problems. We're not limited to any one category — our released products support attention, focus and listening, while Salvera expands our development work into medication management and family care.</p>
+            <p>NextFlow Apps is a small independent team building thoughtful, accessible software for real human problems. We're not limited to any one category — our released products support attention, focus and listening, while our newest development project, Porai, focuses on the tuition journey in Bangladesh. Salvera is paused.</p>
           </details>
           <details>
             <summary>What does "Humans first" mean?</summary>
@@ -1458,11 +1478,11 @@
           </details>
           <details>
             <summary>Are the apps free?</summary>
-            <p>The core experience of our released apps is free to use, with optional premium features in some products. Salvera is in development; its release and pricing details have not been announced.</p>
+            <p>The core experience of our released apps is free to use, with optional premium features in some products. Porai is in development and the waitlist is free; its final pricing will be disclosed before launch. Salvera development is paused.</p>
           </details>
           <details>
             <summary>Which products exist today?</summary>
-            <p><a href="/hushflow/" data-app="hushflow">HushFlow</a> for listening, <a href="/noctra/" data-app="noctra">Noctra</a> for digital wellbeing and app blocking, and <a href="/temvica/" data-app="temvica">Temvica</a> for focus and Pomodoro sessions. HushFlow, Noctra and Temvica are available on Google Play. <a href="/salvera/">Salvera</a>, our medication management and family care app, is in development.</p>
+            <p><a href="/hushflow/" data-app="hushflow">HushFlow</a> for listening, <a href="/noctra/" data-app="noctra">Noctra</a> for digital wellbeing and app blocking, and <a href="/temvica/" data-app="temvica">Temvica</a> for focus and Pomodoro sessions. HushFlow, Noctra and Temvica are available on Google Play. <a href="/porai/">Porai</a> is our upcoming Bangladesh-only tuition marketplace. <a href="/salvera/">Salvera</a> development is paused.</p>
           </details>
           <details>
             <summary>Are you building more?</summary>
@@ -1474,7 +1494,7 @@
           </details>
           <details>
             <summary>Where can I read the legal policies?</summary>
-            <p>Our <a href="/privacy-policy.html">Privacy Policy</a>, <a href="/refund-policy.html">Refund Policy</a>, and <a href="/terms-policy.html">Terms &amp; Conditions</a> are on this website. Each app also has its own privacy policy on its landing page.</p>
+            <p>Our <a href="/privacy-policy.html">Privacy Policy</a>, <a href="/refund-policy.html">Refund Policy</a>, and <a href="/terms-policy.html">Terms &amp; Conditions</a> are on this website. Each app also has relevant privacy information. Porai has dedicated <a href="/porai/terms.html">terms</a>, <a href="/porai/privacy-policy.html">privacy</a>, <a href="/porai/refund-policy.html">refund</a> and <a href="/porai/safety-policy.html">safety</a> policies.</p>
           </details>
         </div>
       </div>
@@ -1502,7 +1522,7 @@
         </div>
         <nav class="footer-col" aria-label="Products">
           <h4>Products</h4>
-          <ul><li><a href="/hushflow/">HushFlow</a></li><li><a href="/noctra/">Noctra</a></li><li><a href="/temvica/">Temvica</a></li><li><a href="/salvera/">Salvera</a></li></ul>
+          <ul><li><a href="/hushflow/">HushFlow</a></li><li><a href="/noctra/">Noctra</a></li><li><a href="/temvica/">Temvica</a></li><li><a href="/porai/">Porai (পড়াই)</a></li><li><a href="/salvera/">Salvera (paused)</a></li></ul>
         </nav>
         <nav class="footer-col" aria-label="Explore">
           <h4>Explore</h4>
@@ -1510,7 +1530,7 @@
         </nav>
         <nav class="footer-col" aria-label="Support and legal">
           <h4>Support</h4>
-          <ul><li><a href="/support.html">Support</a></li><li><a href="/privacy-policy.html">Privacy Policy</a></li><li><a href="/refund-policy.html">Refund Policy</a></li><li><a href="/terms-policy.html">Terms &amp; Conditions</a></li></ul>
+          <ul><li><a href="/support.html">Support</a></li><li><a href="/privacy-policy.html">Privacy Policy</a></li><li><a href="/refund-policy.html">Refund Policy</a></li><li><a href="/terms-policy.html">Terms &amp; Conditions</a></li><li><a href="/porai/terms.html">Porai policies</a></li></ul>
         </nav>
         <nav class="footer-col" aria-label="Connect">
           <h4>Connect</h4>
