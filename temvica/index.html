@@ -684,6 +684,7 @@
   <link rel="stylesheet" href="/assets/css/site-ui.css" />
   <link rel="stylesheet" href="/assets/css/premium.css" />
   <link rel="stylesheet" href="/assets/css/hushflow-gallery.css">
+  <link rel="stylesheet" href="/assets/css/product-tools.css" />
 </head>
 
 <body class="page-product">
@@ -746,6 +747,7 @@
           <p class="lead">Plan what to study, work through a focused Pomodoro session, and take a proper break. Temvica combines study planning and focus tools for Android; optional Premium adds an on-device study helper after setup on supported devices.</p>
           <div class="actions">
             <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.tasfin.focusflow" target="_blank" rel="noopener noreferrer" data-event="product_google_play_click" data-cta-location="hero" data-app="temvica">Get Temvica on Google Play</a>
+            <a class="btn" href="#focus-timer">Use the timer now</a>
             <a class="btn" href="#screenshots">See screenshots</a>
             <a class="btn" href="#features">Explore Study Features</a>
           </div>
@@ -767,6 +769,10 @@
         </div>
       </div>
     </section>
+<section id="focus-timer" class="section" aria-labelledby="focus-timer-heading" data-tool-section hidden>
+  <div class="container"><div class="section-head"><h2 id="focus-timer-heading">Start a session right here</h2><p>A free study timer in your browser. Keep this tab open while it runs.</p></div>
+  <div class="pt-card pt-timer" data-tool="timer" hidden><div class="pt-dial"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="45" pathLength="100"></circle><circle cx="50" cy="50" r="45" pathLength="100"></circle></svg><strong role="timer">25:00</strong></div><div><label class="pt-label">What are you working on?<input type="text" maxlength="80" autocomplete="off" placeholder="Questions 4 to 9, chapter 3"></label><div class="pt-choices" role="group" aria-label="Timer length"><button type="button" data-minutes="25" aria-pressed="true">Focus 25 min</button><button type="button" data-minutes="45" aria-pressed="false">Flow 45 min</button><button type="button" data-minutes="90" aria-pressed="false">Deep 90 min</button><button type="button" data-minutes="10" data-rest="1" aria-pressed="false">Rest 10 min</button></div><div class="pt-choices"><button type="button" class="pt-go" data-go>Start</button><button type="button" data-reset>Reset</button></div><p class="pt-status" role="status"></p></div></div></div>
+</section>
 <!-- nextflow:product-proof -->
 <section id="screenshots" class="section product-proof hf-gallery" aria-labelledby="product-proof-heading" data-hf-gallery>
   <div class="container">
@@ -1303,7 +1309,7 @@
             <span>NextFlow Apps</span>
           </a>
           <p class="footer-tagline">Technology that respects your attention.</p>
-          <p class="legal-note">Thoughtful, independent apps from NextFlow Apps. See our <a href="/terms-policy.html">Terms</a>, <a href="/privacy-policy.html">Privacy</a>, and <a href="/refund-policy.html">Refunds</a>.</p>
+          <p class="legal-note">Thoughtful apps from NextFlow Apps. See our <a href="/terms-policy.html">Terms</a>, <a href="/privacy-policy.html">Privacy</a>, and <a href="/refund-policy.html">Refunds</a>.</p>
         </div>
         <nav class="footer-col" aria-label="Products">
           <h4>Products</h4>
@@ -1336,5 +1342,6 @@
   <script src="/assets/js/premium.js" defer></script>
   <script src="/assets/js/acquisition.js" defer></script>
   <script src="/assets/js/hushflow-gallery.js" defer></script>
+<script src="/assets/js/product-tools.js" defer></script>
 </body>
 </html>
