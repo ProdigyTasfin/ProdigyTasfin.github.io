@@ -1,0 +1,42 @@
+.hush-holiday { scroll-margin-top:90px; padding:0 0 46px; }
+.hush-holiday-panel {
+  --holiday-surface:#1a1324; --holiday-ink:#fff9f4; --holiday-muted:#e2d8e2;
+  position:relative; overflow:hidden; border-radius:24px; color:var(--holiday-ink);
+  background:radial-gradient(ellipse at 95% 20%, #573045 0%, transparent 44%),linear-gradient(140deg,#211324,#131221 70%);
+  border:1px solid #69434e; padding:clamp(22px,4vw,44px);
+}
+.hush-holiday-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(240px,.44fr); gap:clamp(18px,4vw,42px); align-items:start; }
+.hush-holiday-panel h2 { font-size:clamp(2rem,4.8vw,3.6rem); line-height:1.08; margin:0 0 14px; color:var(--holiday-ink); max-width:18ch; }
+.hush-holiday-eyebrow { display:inline-flex; gap:.45rem; align-items:center; margin:0 0 16px; color:#ffe0be; letter-spacing:.1em; font-size:.72rem; font-weight:750; text-transform:uppercase; }
+.hush-holiday-panel .holiday-intro,.hush-holiday-panel .holiday-note,.hush-holiday-panel .holiday-status { color:var(--holiday-muted); }
+.hush-holiday-panel .holiday-status { margin:16px 0; font-size:.86rem; }
+.hush-holiday-pricebox { padding:18px 20px; border:1px solid #8c605a; border-radius:16px; background:rgba(255,255,255,.06); }
+.hush-holiday-pricebox p { margin:0; color:var(--holiday-muted); }
+.hush-holiday-pricebox .holiday-price { font-size:clamp(2.3rem,6vw,3.45rem); color:#ffe0be; font-weight:800; letter-spacing:-.055em; line-height:1.12; margin:6px 0; }
+.hush-holiday-pricebox del { font-size:1rem; color:var(--holiday-muted); font-weight:400; letter-spacing:0; }
+.hush-holiday-pricebox .holiday-badge { display:inline-block; margin:0 0 10px; padding:.2rem .55rem; font-size:.8rem; font-weight:700; border-radius:999px; color:#242018; background:#ffe0be; }
+.hush-holiday-pricebox strong { color:var(--holiday-ink); }
+.hush-holiday-panel .holiday-button { display:inline-flex; justify-content:center; align-items:center; min-height:48px; padding:10px 20px; margin:16px 0 0; border-radius:9px; text-decoration:none; color:#211324; background:#fff2e5; font-weight:750; }
+.hush-holiday-panel .holiday-button:hover { background:#ffe0be; }
+.hush-holiday-panel .holiday-note { font-size:.8rem; margin:14px 0 0; }
+.hush-holiday-countries { margin-top:18px; }
+.hush-holiday-countries summary { min-height:44px; cursor:pointer; display:list-item; color:#ffe0be; font-weight:700; }
+.hush-holiday-countries ul { display:grid; grid-template-columns:1fr 1fr; gap:8px 18px; list-style:none; margin:8px 0 0; padding:0; }
+.hush-holiday-countries li { display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 12px; border-bottom:1px solid rgba(255,255,255,.15); padding:6px 0; color:var(--holiday-muted); font-size:.86rem; }
+.hush-holiday-countries strong { color:var(--holiday-ink); font-variant-numeric:tabular-nums; }
+.hush-holiday-video { margin:0 auto; width:min(100%,300px); }
+.hush-holiday-video video { width:100%; display:block; aspect-ratio:9/16; border-radius:18px; background:#1a1324; border:1px solid #69434e; object-fit:contain; }
+.hush-holiday-video figcaption { color:var(--holiday-muted); font-size:.8rem; margin:10px 0 0; }
+.hush-holiday-monthly { margin-top:22px; border-top:1px solid rgba(255,255,255,.16); padding-top:18px; }
+.hush-holiday-monthly h3 { color:var(--holiday-ink); font-size:1.2rem; margin:0 0 6px; }
+.hush-holiday-monthly p { color:var(--holiday-muted); margin:0 0 8px; }
+.hush-holiday-monthly a { color:#ffe0be; font-weight:650; text-underline-offset:3px; }
+.hush-holiday-panel :focus-visible { outline:3px solid #ffe0be; outline-offset:3px; }
+[data-holiday-dated][hidden] { display:none !important; }
+@media(max-width:720px) {
+  .hush-holiday-layout { grid-template-columns:1fr; }
+  .hush-holiday-video { width:min(100%,270px); margin-top:10px; }
+  .hush-holiday-countries ul { grid-template-columns:1fr; }
+}
+
+.hush-holiday[data-holiday-phase="ended"] .hush-holiday-layout { grid-template-columns:1fr; }
