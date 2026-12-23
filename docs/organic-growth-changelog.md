@@ -118,3 +118,10 @@ Palma is a real BOOX Android device, but its query does not establish HushFlow c
 ## N. Compare outcomes
 
 For every priority page, compare impressions, clicks, CTR, average position and query mix; then measured article -> product transitions, Play clicks, primary CTA CTR and pricing interest. Installs and paid conversions are **unavailable**, rather than zero, until reliable app/Play attribution is connected. Preserve the supplied baseline and establish an event baseline only after activating a real collector. The [release report](search-console-release.md) includes the supplied page figures and derived CTR; [measurement definitions](acquisition-measurement.md) explain denominators and consent limits.
+
+# December 23, 2026: 2026 recap, problem finder and two guides
+
+- Homepage: searchable problem finder linking to guides, Google Search and download explorer, country lookup, two new recap videos and four more postcards. Existing sections and media are kept.
+- Figures 25,109, 75,519 and 94,792 are Google Search impressions, as the studio's December video states ("times on Google"). HTML labels that called them visitors were corrected. Clicks for 22 July to 20 December: 664.
+- New guides: `/articles/how-to-stop-scrolling-at-night/` (Noctra) and `/articles/how-to-study-without-checking-your-phone/` (Temvica). They own the bedtime and phone-checking queries; the doomscrolling, detox and Pomodoro guides link to them.
+- Google Play facts checked in December 2026: HushFlow 4.4 stars from 10 reviews and 500+ downloads. No rating schema was added.
