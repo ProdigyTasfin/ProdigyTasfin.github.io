@@ -1146,6 +1146,7 @@
   <link rel="stylesheet" href="/assets/css/premium.css" />
   <link rel="stylesheet" href="/assets/css/product-pages.css" />
   <link rel="stylesheet" href="/assets/css/home-discovery.css" />
+  <link rel="stylesheet" href="/assets/css/home-recap.css" />
   <style>@media(min-width:901px){.page-home .porai-feature-card{grid-column:1/-1}}.porai-feature-card .product-desc{max-width:780px}</style>
   <meta property="og:image" content="https://play-lh.googleusercontent.com/6WnXZqXM-VVJLyX_THGoTLeQNs9bMKT9j6-U01e1HbqCGkWukRmtyoFuRF9AQxxjdQ=s188-rw" />
   <meta property="og:image:alt" content="NextFlow Apps official logo" />
@@ -1207,8 +1208,9 @@
           <h1 id="hero-heading">Technology that respects your <span class="hero-emphasis">attention.</span></h1>
           <p class="lead">Listen with your screen off, block distracting apps, and study with a Pomodoro timer. We build Android tools that help you make space for what matters. Our newest project is Porai (পড়াই), a tuition management marketplace designed exclusively for Bangladesh.</p>
           <div class="actions">
-            <a class="btn primary" href="#solutions">Find a solution</a>
+            <a class="btn primary" href="#solutions">Browse practical guides</a>
             <a class="btn" href="#products">Explore our apps</a>
+            <a class="btn" href="#year-in-review">2026 recap</a>
             <a class="btn" href="/porai/">Meet Porai (পড়াই)</a>
           </div>
           <p class="trust"><span>Independent by design</span><span>Made for Android</span><span>Free to try</span></p>
@@ -1240,52 +1242,39 @@
     <section id="solutions" class="section nf-discovery" aria-labelledby="solutions-heading">
       <div class="container">
         <div class="section-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span> Find a solution</span>
-          <h2 id="solutions-heading">What would make your day easier?</h2>
-          <p>Start with a problem, not an app. Explore practical Android guides and the tools we build to help.</p>
+          <h2 id="solutions-heading">Practical guides for everyday Android problems.</h2>
+          <p>Learn how to keep music playing with the screen off, stop endless scrolling, block distractions, and study with the Pomodoro technique. Each guide starts with steps you can try yourself, with or without our apps.</p>
         </div>
-        <div class="nf-discovery-tools" data-solution-tools hidden>
-          <label for="solution-search">Search for a problem</label>
-          <div class="nf-search-row"><input id="solution-search" type="search" placeholder="Try screen-off music, doomscrolling, Pomodoro…" autocomplete="off"><button class="nf-control" type="button" data-solution-reset>Clear</button></div>
-          <div class="nf-filter" role="group" aria-label="Filter solutions">
-            <button type="button" class="nf-control" data-solution-filter="all" aria-pressed="true">All solutions</button>
-            <button type="button" class="nf-control" data-solution-filter="listen" aria-pressed="false">Listening &amp; rest</button>
-            <button type="button" class="nf-control" data-solution-filter="habits" aria-pressed="false">Digital wellbeing</button>
-            <button type="button" class="nf-control" data-solution-filter="study" aria-pressed="false">Study &amp; focus</button>
-            <button type="button" class="nf-control" data-solution-filter="tuition" aria-pressed="false">Tuition</button>
-          </div>
-          <p class="nf-result" data-solution-count role="status" aria-live="polite"></p>
-        </div>
-        <div class="nf-solution-grid" data-solution-list>
-          <article class="nf-solution" data-solution="listen" data-keywords="music audio podcast background screen locked lock phone playback battery youtube play">
+        <div class="nf-solution-grid">
+          <article class="nf-solution">
             <span class="nf-solution-label">HushFlow</span><h3>Play music with the screen off</h3><p>Keep supported audio playing when you lock your phone, while using other apps or doing something else.</p>
             <div class="nf-solution-links"><a href="/articles/how-to-play-audio-with-screen-off-android/">Screen-off playback guide <span aria-hidden="true">↗</span></a><a href="/hushflow/">Explore HushFlow <span aria-hidden="true">→</span></a></div>
           </article>
-          <article class="nf-solution" data-solution="listen" data-keywords="sleep bedtime night timer asmr relaxation podcast audio">
+          <article class="nf-solution">
             <span class="nf-solution-label">HushFlow</span><h3>Stop music automatically at bedtime</h3><p>Set a sleep timer for your playlist or podcast so playback stops when you want to rest.</p>
             <div class="nf-solution-links"><a href="/articles/how-to-use-a-music-sleep-timer-on-android/">Music sleep timer guide <span aria-hidden="true">↗</span></a><a href="/hushflow/">Explore HushFlow <span aria-hidden="true">→</span></a></div>
           </article>
-          <article class="nf-solution" data-solution="habits" data-keywords="stop scrolling doomscroll doomscrolling reels shorts tiktok instagram social media reduce screen time">
+          <article class="nf-solution">
             <span class="nf-solution-label">Noctra</span><h3>Stop endless scrolling</h3><p>Recognize automatic app-opening habits and use practical boundaries to interrupt them.</p>
             <div class="nf-solution-links"><a href="/articles/how-to-reduce-doomscrolling-on-android/">Reduce doomscrolling guide <span aria-hidden="true">↗</span></a><a href="/noctra/">Explore Noctra <span aria-hidden="true">→</span></a></div>
           </article>
-          <article class="nf-solution" data-solution="habits" data-keywords="block distraction app social media phone focus blocker screen time digital detox">
+          <article class="nf-solution">
             <span class="nf-solution-label">Noctra</span><h3>Block distracting apps on Android</h3><p>Choose which apps distract you and set boundaries that make it easier to focus.</p>
             <div class="nf-solution-links"><a href="/articles/how-to-block-distracting-apps-on-android/">App blocking guide <span aria-hidden="true">↗</span></a><a href="/noctra/">Explore Noctra <span aria-hidden="true">→</span></a></div>
           </article>
-          <article class="nf-solution" data-solution="study" data-keywords="study studying exam revision productivity homework university student pomodoro timer plan">
+          <article class="nf-solution">
             <span class="nf-solution-label">Temvica</span><h3>Study with a Pomodoro timer</h3><p>Break revision into focused sessions and planned breaks, and keep track of tasks and notes.</p>
             <div class="nf-solution-links"><a href="/articles/how-to-use-pomodoro-for-studying/">Pomodoro study guide <span aria-hidden="true">↗</span></a><a href="/temvica/">Explore Temvica <span aria-hidden="true">→</span></a></div>
           </article>
-          <article class="nf-solution" data-solution="study" data-keywords="coding programming developer work focus deep productivity timer pomodoro">
+          <article class="nf-solution">
             <span class="nf-solution-label">Temvica</span><h3>Focus while coding or working</h3><p>Use timed work sessions and breaks to bring some structure to demanding tasks.</p>
             <div class="nf-solution-links"><a href="/articles/pomodoro-timer-for-coding/">Pomodoro for coding guide <span aria-hidden="true">↗</span></a><a href="/temvica/">Explore Temvica <span aria-hidden="true">→</span></a></div>
           </article>
-          <article class="nf-solution" data-solution="tuition" data-keywords="tutor tuition guardian teacher home tutoring bangladesh dhaka পড়াই পড়া টিউশন শিক্ষক">
+          <article class="nf-solution">
             <span class="nf-solution-label">Porai · in development</span><h3>Find tuition opportunities in Bangladesh</h3><p>Explore our upcoming marketplace for guardians and tutors. Registration and payments are not open.</p>
             <div class="nf-solution-links"><a href="/porai/">Learn about Porai <span aria-hidden="true">↗</span></a><a href="/porai/#join">Join the free waitlist <span aria-hidden="true">→</span></a></div>
           </article>
         </div>
-        <p data-solution-empty hidden>No matching guide yet. Try a shorter search, <a href="/articles/">browse all guides</a> or <a href="/support.html">ask for help</a>.</p>
         <p class="nf-section-end"><a class="btn" href="/articles/">Explore all practical guides →</a></p>
       </div>
     </section>
@@ -1385,6 +1374,28 @@
     <!-- ============================================================
          MISSION — Humans first
          ============================================================ -->
+<section class="section recap-section" id="year-in-review" aria-labelledby="recap-heading">
+ <div class="container">
+   <div class="recap-band">
+     <div class="recap-intro"><div><span class="recap-overline"><span aria-hidden="true">✦</span> NEXTFLOW APPS <span>·</span> 2026 IN REVIEW</span>
+      <h2 id="recap-heading">A little studio. <span>A world of stories.</span></h2>
+      <p>From study desks and quiet listening to healthier digital routines, thank you for making room for NextFlow Apps in your day.</p>
+      <a href="#global-reach" class="recap-link">Explore our worldwide reach <span aria-hidden="true">↓</span></a>
+      </div><span class="recap-tag">STUDIO RECAP · 2026</span></div>
+     <div class="recap-layout">
+       <div class="recap-feature"><figure class="recap-video"><video controls preload="none" playsinline width="540" height="960" poster="/assets/media/recap-2026/recap-poster.webp" aria-label="2026 Wrapped · 19 seconds"><source src="/assets/media/recap-2026/nextflow-2026-visitor-recap.mp4" type="video/mp4">Your browser cannot play this video.</video><figcaption><strong>2026 Wrapped · 19 seconds</strong><span>A short recap of our earlier 2026 website reach and a thank-you to our visitors.</span></figcaption></figure></div>
+       <div class="recap-stories">
+        <div class="recap-stories-head"><div><span class="recap-overline">Postcards from around the world</span><h3>Every visitor matters.</h3></div><div class="recap-actions" data-recap-actions hidden><button type="button" data-recap-prev aria-label="Previous postcard">←</button><button type="button" data-recap-next aria-label="Next postcard">→</button></div></div>
+        <p class="recap-muted">Slide through the studio’s four visitor postcards. Swipe, scroll, or use the arrow buttons.</p>
+        <div class="recap-track" tabindex="0" aria-label="Visitor postcards" data-recap-track><figure class="recap-card"><img src="/assets/media/recap-2026/hello-nauru.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="Orange retro travel poster celebrating a single visitor from Nauru and reporting 25,109 visitors from 187 places."><figcaption><strong>Hello, Nauru!</strong><span>A postcard for the visitor from Nauru.</span></figcaption></figure><figure class="recap-card"><img src="/assets/media/recap-2026/visitors-receipt.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="Blue receipt-style infographic showing country counts, including United States 9,161 and India 3,280, with 25,109 visitors total."><figcaption><strong>Here’s who dropped by</strong><span>Country-level visitor counts, displayed as a receipt.</span></figcaption></figure><figure class="recap-card"><img src="/assets/media/recap-2026/visitor-universe.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="Planet infographic of visitor counts for the United States, India, United Kingdom, Canada and other locations."><figcaption><strong>Our little universe</strong><span>Countries shown as planets in a playful illustration.</span></figcaption></figure><figure class="recap-card"><img src="/assets/media/recap-2026/find-your-country.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="Typographic poster listing visitor countries and territories, beginning with United States, India and United Kingdom."><figcaption><strong>Can you find your country?</strong><span>Our reported visitor locations, arranged by size.</span></figcaption></figure></div>
+        <p class="recap-counter" data-recap-counter aria-live="polite">4 postcards</p>
+        <p class="recap-source">Studio-reported earlier-2026 website snapshot: 25,109 visitors across 187 places. This historical recap does not represent active app users, Google Play installs, or the separate December website-share snapshot below.</p>
+       </div>
+     </div>
+   </div>
+ </div>
+</section>
+
     <section id="global-reach" class="section nf-reach" aria-labelledby="reach-heading">
       <div class="container">
         <div class="section-head"><span class="eyebrow"><span class="dot" aria-hidden="true"></span> NextFlow Apps around the world</span>
@@ -1618,7 +1629,7 @@
         </nav>
         <nav class="footer-col" aria-label="Explore">
           <h4>Explore</h4>
-          <ul><li><a href="/#solutions">Find a solution</a></li><li><a href="/#global-reach">Worldwide reach</a></li><li><a href="/#mission">Mission</a></li><li><a href="/#team">Team</a></li><li><a href="/#products">Products</a></li><li><a href="/articles/">Articles</a></li><li><a href="/partnerships.html">Partnerships</a></li></ul>
+          <ul><li><a href="/#solutions">Practical Android guides</a></li><li><a href="/#global-reach">Worldwide reach</a></li><li><a href="/#year-in-review">2026 recap</a></li><li><a href="/#mission">Mission</a></li><li><a href="/#team">Team</a></li><li><a href="/#products">Products</a></li><li><a href="/articles/">Articles</a></li><li><a href="/partnerships.html">Partnerships</a></li></ul>
         </nav>
         <nav class="footer-col" aria-label="Support and legal">
           <h4>Support</h4>
@@ -1643,6 +1654,7 @@
   <script src="/assets/js/premium.js" defer></script>
   <script src="/assets/js/acquisition.js" defer></script>
   <script src="/assets/js/home-discovery.js" defer></script>
+  <script src="/assets/js/home-recap.js" defer></script>
 
 
 </body>
