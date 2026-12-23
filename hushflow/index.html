@@ -628,6 +628,7 @@
   <link rel="stylesheet" href="/assets/css/hushflow-gallery.css">
   <link rel="stylesheet" href="/assets/css/hushflow-holiday.css">
   <link rel="stylesheet" href="/assets/css/product-tools.css" />
+  <link rel="stylesheet" href="/assets/css/theme-2026.css" />
 </head>
 
 <body class="page-product">
@@ -638,7 +639,7 @@
     <div class="container nav">
       <a class="brand" href="/" aria-label="NextFlow Apps home">
         <span class="brand-mark" aria-hidden="true">
-          <img src="https://play-lh.googleusercontent.com/6WnXZqXM-VVJLyX_THGoTLeQNs9bMKT9j6-U01e1HbqCGkWukRmtyoFuRF9AQxxjdQ=s188-rw" alt="" width="32" height="32" />
+          <img src="/assets/brand/favicon-48.png" alt="" width="32" height="32" />
         </span>
         <span>NextFlow Apps</span>
       </a>
@@ -654,6 +655,7 @@
         <a href="/support.html">Support</a>
       </nav>
       <div class="nav-tools">
+        <a class="find-button" href="/#find-help" data-find>Find help</a>
         <details class="theme-menu" data-theme-menu hidden>
           <summary aria-label="Choose color theme" title="Appearance">
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor"/></svg>
@@ -673,6 +675,7 @@
   </header>
 
   <main id="main">
+  <div class="nf-band">
 
     <nav class="container breadcrumb" aria-label="Breadcrumb">
       <ol>
@@ -704,13 +707,11 @@
           </div>
         </div>
 
-        <div class="visual">
-          <img class="visual-icon" src="https://lh3.googleusercontent.com/wpsyy7GrBdTJJx8Xh0SyS57p1JBq0B3pHwSF7p7dzIG6SyA5zIIXqNkgjmHEM5wAnur4y26ptpfjRP2K4GqD" alt="HushFlow screen off music player app icon" width="512" height="512" loading="eager" decoding="async" />
-          <strong>HushFlow</strong>
-          <span>Screen‑off playback · Offline listening · Sleep timer · EQ</span>
-        </div>
+        <div class="visual nf-screens" data-screens><div class="nf-screens-top"><img class="visual-icon" src="https://lh3.googleusercontent.com/wpsyy7GrBdTJJx8Xh0SyS57p1JBq0B3pHwSF7p7dzIG6SyA5zIIXqNkgjmHEM5wAnur4y26ptpfjRP2K4GqD" alt="" width="512" height="512" loading="eager" decoding="async" /><div><strong>HushFlow</strong><span>Screen‑off playback · Offline listening · Sleep timer · EQ</span></div></div><div class="nf-screens-stage"><img src="/assets/hushflow/gallery/hushflow-1-screen-off-640.webp" alt="HushFlow Android music player with a locked phone beside a playing track; screen off, sound on." width="640" height="1138" fetchpriority="high"><div class="nf-screens-tabs" role="group" aria-label="App screens"><button type="button" data-src="/assets/hushflow/gallery/hushflow-1-screen-off-640.webp" data-alt="HushFlow Android music player with a locked phone beside a playing track; screen off, sound on." data-title="Screen-off music playback" aria-label="Screen-off music playback" aria-pressed="true"><img src="/assets/hushflow/gallery/hushflow-1-screen-off-160.webp" alt="" width="160" height="284" loading="lazy"></button><button type="button" data-src="/assets/hushflow/gallery/hushflow-2-home-640.webp" data-alt="HushFlow home screen showing mood mixes for focus, sleep, relaxation and study." data-title="Discover mixes for your mood" aria-label="Discover mixes for your mood" aria-pressed="false"><img src="/assets/hushflow/gallery/hushflow-2-home-160.webp" alt="" width="160" height="284" loading="lazy"></button><button type="button" data-src="/assets/hushflow/gallery/hushflow-3-read-along-640.webp" data-alt="HushFlow Read Along view with a highlighted caption line and playback timeline." data-title="Read Along captions and lyrics" aria-label="Read Along captions and lyrics" aria-pressed="false"><img src="/assets/hushflow/gallery/hushflow-3-read-along-160.webp" alt="" width="160" height="284" loading="lazy"></button><button type="button" data-src="/assets/hushflow/gallery/hushflow-4-chapters-640.webp" data-alt="HushFlow podcast chapter list with the current chapter and its playback progress." data-title="Podcast chapter navigation" aria-label="Podcast chapter navigation" aria-pressed="false"><img src="/assets/hushflow/gallery/hushflow-4-chapters-160.webp" alt="" width="160" height="284" loading="lazy"></button><button type="button" data-src="/assets/hushflow/gallery/hushflow-5-audio-settings-640.webp" data-alt="HushFlow Audio Settings screen with speed, pitch and equalizer preset controls." data-title="Audio Lab and equalizer" aria-label="Audio Lab and equalizer" aria-pressed="false"><img src="/assets/hushflow/gallery/hushflow-5-audio-settings-160.webp" alt="" width="160" height="284" loading="lazy"></button></div></div><p class="nf-screens-caption" aria-live="polite">Screen-off music playback</p></div>
       </div>
-    </section>
+    </section></div>
+  <nav class="nf-jump" aria-label="On this page"><div class="container"><a href="#holiday-lifetime">Holiday offer</a><a href="#fix-playback">Fix playback</a><a href="#screenshots">Screenshots</a><a href="#features">Features</a><a href="#plans">Plans</a><a href="#faq">Questions</a><a href="#related-guides">Guides</a></div></nav>
+
     <section id="holiday-lifetime" class="container hush-holiday" aria-labelledby="holiday-heading">
       <div class="hush-holiday-panel">
         <div class="hush-holiday-layout">
@@ -1205,91 +1206,91 @@
 </section>
 <!-- /nextflow:product-plans -->
 <!-- FAQ -->
-    <section class="section faq" aria-labelledby="faq-heading">
+    <section id="faq" class="section faq" aria-labelledby="faq-heading">
       <div class="container">
         <h2 id="faq-heading">Frequently asked questions</h2>
         <div class="grid two">
-          <details>
+          <details id="q-is-hushflow-an-affordable-alternative-to-a-music-subscriptio">
             <summary>Is HushFlow an affordable alternative to a music subscription?</summary>
             <p>HushFlow is a music and podcast player for audio you have access to, rather than a streaming catalog such as Spotify. You can start with free listening tools, including background playback, and manage what plays next using supported playback controls. Optional Monthly or Yearly Premium and Lifetime provide different ways to pay. HushFlow does not include another service’s licensed catalog.</p>
           </details>
-          <details>
+          <details id="q-what-is-hushflow">
             <summary>What is HushFlow?</summary>
             <p>HushFlow is an Android music and podcast player with screen‑off playback, background listening, a sleep timer, lyrics, offline downloads, and a 10‑band equalizer.</p>
           </details>
-          <details>
+          <details id="q-can-hushflow-keep-music-playing-when-my-screen-turns-off">
             <summary>Can HushFlow keep music playing when my screen turns off?</summary>
             <p>Yes. HushFlow is designed to continue supported audio playback while the screen is off or the device is locked, subject to Android device and system limitations.</p>
           </details>
-          <details>
+          <details id="q-can-hushflow-play-music-while-my-phone-is-locked">
             <summary>Can HushFlow play music while my phone is locked?</summary>
             <p>Yes. HushFlow supports playback while the phone is locked, provided Android allows the app to remain active in the background.</p>
           </details>
-          <details>
+          <details id="q-can-music-play-when-my-phone-is-completely-powered-off">
             <summary>Can music play when my phone is completely powered off?</summary>
             <p>No. If an Android device is completely powered down, no app can continue running. HushFlow supports playback when the screen is off or the device is locked.</p>
           </details>
-          <details>
+          <details id="q-does-hushflow-support-background-playback">
             <summary>Does HushFlow support background playback?</summary>
             <p>Yes. HushFlow is built for background playback, allowing you to use other apps while audio continues to play.</p>
           </details>
-          <details>
+          <details id="q-can-i-listen-to-podcasts-with-the-screen-off">
             <summary>Can I listen to podcasts with the screen off?</summary>
             <p>Yes. Podcast playback works with screen‑off and background playback just like music.</p>
           </details>
-          <details>
+          <details id="q-does-hushflow-have-a-sleep-timer">
             <summary>Does HushFlow have a sleep timer?</summary>
             <p>Yes. You can set a countdown timer to stop playback automatically, with an option to stop after the current track.</p>
           </details>
-          <details>
+          <details id="q-can-i-use-the-sleep-timer-for-podcasts">
             <summary>Can I use the sleep timer for podcasts?</summary>
             <p>Yes. The sleep timer works with both music and podcast playback.</p>
           </details>
-          <details>
+          <details id="q-does-hushflow-show-lyrics">
             <summary>Does HushFlow show lyrics?</summary>
             <p>Lyrics are displayed when available for the track you're listening to. Availability depends on the audio source.</p>
           </details>
-          <details>
+          <details id="q-does-hushflow-include-an-equalizer">
             <summary>Does HushFlow include an equalizer?</summary>
             <p>Yes. HushFlow includes a 10‑band equalizer and related Audio Lab controls.</p>
           </details>
-          <details>
+          <details id="q-what-is-a-10-band-equalizer">
             <summary>What is a 10‑band equalizer?</summary>
             <p>A 10‑band equalizer lets you adjust ten frequency bands — from bass to treble — to shape the sound to your personal preference.</p>
           </details>
-          <details>
+          <details id="q-can-i-control-hushflow-from-the-lock-screen">
             <summary>Can I control HushFlow from the lock screen?</summary>
             <p>Yes. HushFlow supports lock‑screen and notification controls where Android allows them.</p>
           </details>
-          <details>
+          <details id="q-does-hushflow-support-offline-downloads">
             <summary>Does HushFlow support offline downloads?</summary>
             <p>Yes, HushFlow Premium allows downloading of supported audio for offline playback. Availability depends on the source and your access rights.</p>
           </details>
-          <details>
+          <details id="q-can-i-choose-the-audio-language-in-a-podcast">
             <summary>Can I choose the audio language in a podcast?</summary>
             <p>When a supported podcast or video includes multiple audio tracks, HushFlow lets you select the available language you prefer. HushFlow does not translate or dub audio.</p>
           </details>
-          <details>
+          <details id="q-do-i-need-to-sign-in-to-use-hushflow">
             <summary>Do I need to sign in to use HushFlow?</summary>
             <p>Yes. The current version requires Google Sign‑In. Guest Mode has been retired.</p>
           </details>
-          <details>
+          <details id="q-can-i-restore-my-downloaded-files-after-reinstalling">
             <summary>Can I restore my downloaded files after reinstalling?</summary>
             <p>After signing in, HushFlow can restore your download history (list of downloaded items). You can then re‑download the actual media files to your device. The files themselves are not automatically cloud‑backed‑up.</p>
           </details>
-          <details>
+          <details id="q-is-hushflow-available-for-android">
             <summary>Is HushFlow available for Android?</summary>
             <p>Yes. HushFlow is available for compatible Android devices through Google Play.</p>
           </details>
-          <details>
+          <details id="q-is-hushflow-free">
             <summary>Is HushFlow free?</summary>
             <p>HushFlow offers a free experience with core playback and selected ad‑supported access. Premium features are available through optional in‑app purchases.</p>
           </details>
-          <details>
+          <details id="q-where-can-i-download-hushflow">
             <summary>Where can I download HushFlow?</summary>
             <p>HushFlow is available on Google Play. <a href="https://play.google.com/store/apps/details?id=com.tasfin.hushflow" target="_blank" rel="noopener noreferrer" data-event="product_google_play_click" data-cta-location="body" data-app="hushflow">Download it here</a>.</p>
           </details>
-          <details>
+          <details id="q-how-do-i-delete-my-hushflow-data">
             <summary>How do I delete my HushFlow data?</summary>
             <p>Clearing app storage or uninstalling removes local app data from your device, not your HushFlow account or its associated data. To request account deletion, email <a href="mailto:support@nextflow-apps.com">support@nextflow-apps.com</a>. See our <a href="/hushflow/privacy-policy.html#account-deletion">account deletion policy</a>.</p>
           </details>
@@ -1385,7 +1386,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a class="brand" href="/" aria-label="NextFlow Apps home">
-            <span class="brand-mark" aria-hidden="true"><img src="https://play-lh.googleusercontent.com/6WnXZqXM-VVJLyX_THGoTLeQNs9bMKT9j6-U01e1HbqCGkWukRmtyoFuRF9AQxxjdQ=s188-rw" alt="" width="32" height="32" /></span>
+            <span class="brand-mark" aria-hidden="true"><img src="/assets/brand/favicon-48.png" alt="" width="32" height="32" /></span>
             <span>NextFlow Apps</span>
           </a>
           <p class="footer-tagline">Technology that respects your attention.</p>
@@ -1425,5 +1426,6 @@
   <script src="/assets/js/hushflow-holiday-2026.js" defer></script>
 
 <script src="/assets/js/product-tools.js" defer></script>
+<script src="/assets/js/site-2026.js" defer></script>
 </body>
 </html>
