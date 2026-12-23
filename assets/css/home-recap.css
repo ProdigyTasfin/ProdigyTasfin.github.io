@@ -20,12 +20,12 @@
 .recap-actions[hidden]{display:none}
 .recap-actions button{border:1px solid #647d9b;color:#fff;background:#203954;border-radius:10px;min-width:42px;min-height:42px;font-size:1.15rem;cursor:pointer}
 .recap-actions button:disabled{opacity:.4;cursor:default}
-.recap-track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,calc(50% - 8px));gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 10px;scrollbar-color:#7290b1 #1c314d}
-.recap-card{scroll-snap-align:start;display:block}
+.recap-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 10px;scrollbar-color:#7290b1 #1c314d}
+.recap-track .recap-card{flex:0 0 calc(50% - 8px);scroll-snap-align:start;display:block}
 .recap-card img{width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;border-radius:13px;display:block;background:#fff}
 .recap-counter{margin:4px 0}
 .recap-source{border-top:1px solid #41516d;margin-top:15px;padding-top:12px;line-height:1.55}
 .recap-track:focus-visible,.recap-section button:focus-visible,.recap-link:focus-visible{outline:2px solid #eecd7d;outline-offset:3px}
 @media(max-width:800px){.recap-layout{grid-template-columns:1fr}.recap-feature{max-width:330px;width:100%;margin-inline:auto}.recap-intro{flex-wrap:wrap}.recap-tag{display:none}}
-@media(max-width:520px){.recap-section{padding:42px 0}.recap-band{padding:18px;border-radius:18px}.recap-intro{margin-bottom:22px}.recap-track{grid-auto-columns:83%}}
+@media(max-width:520px){.recap-section{padding:42px 0}.recap-band{padding:18px;border-radius:18px}.recap-intro{margin-bottom:22px}.recap-track .recap-card{flex-basis:83%}}
 @media(prefers-reduced-motion:reduce){.recap-section *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
