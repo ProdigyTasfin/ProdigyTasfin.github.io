@@ -665,6 +665,7 @@
   <link rel="stylesheet" href="/assets/css/site-ui.css" />
   <link rel="stylesheet" href="/assets/css/premium.css" />
   <link rel="stylesheet" href="/assets/css/hushflow-gallery.css">
+  <link rel="stylesheet" href="/assets/css/product-tools.css" />
 </head>
 
 <body class="page-product">
@@ -725,6 +726,7 @@
           <p class="lead">Noctra helps you block selected distracting apps, filter supported adult domains with Adult Shield, and protect focused time on Android. Choose boundaries that fit your routine, with clear permission and filtering limits.</p>
           <div class="actions">
             <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.tasfin.noctra" target="_blank" rel="noopener noreferrer" data-event="product_google_play_click" data-cta-location="hero" data-app="noctra">Get Noctra on Google Play</a>
+            <a class="btn" href="#try-the-pause">Try the pause</a>
             <a class="btn" href="#screenshots">See screenshots</a>
             <a class="btn" href="#features">Explore Focus Features</a>
             <a class="btn" href="/articles/digital-detox-plan-for-students/" data-event="product_guide_click" data-app="noctra" data-cta-location="hero">Try the 7-Day Digital Detox Plan</a>
@@ -767,6 +769,10 @@
         </div>
       </div>
     </section>
+<section id="try-the-pause" class="section" aria-labelledby="try-the-pause-heading" data-tool-section hidden>
+  <div class="container"><div class="section-head"><h2 id="try-the-pause-heading">Would you still open it?</h2><p>Try a short pause, then see how much time you could get back.</p></div>
+  <div class="pt-two"><div class="pt-card" data-tool="pause" hidden><h3>Try the pause</h3><p>A 10-second demo of the idea. In Noctra, the pause can last 45 seconds.</p><div class="pt-pause"></div></div><form class="pt-card" data-tool="screen-time" hidden><h3>What does scrolling add up to?</h3><p>Use the daily figure from Digital Wellbeing, or your best guess.</p><label class="pt-label"><span class="pt-range">Scrolling now <output data-out="now">2 h a day</output></span><input type="range" name="now" min="15" max="480" step="15" value="120"></label><div class="pt-numbers"><p><strong data-out="week">14 hours</strong>every week</p><p><strong data-out="year">30 days</strong>every year, day and night</p></div><label class="pt-label"><span class="pt-range">If I cut <output data-out="cut">30 min less</output></span><input type="range" name="cut" min="15" max="120" step="15" value="30"></label><div class="pt-numbers"><p><strong data-out="back">183 hours</strong>back in a year</p></div></form></div></div>
+</section>
 <!-- nextflow:product-proof -->
 <section id="screenshots" class="section product-proof hf-gallery" aria-labelledby="product-proof-heading" data-hf-gallery>
   <div class="container">
@@ -1249,7 +1255,7 @@
             <span>NextFlow Apps</span>
           </a>
           <p class="footer-tagline">Technology that respects your attention.</p>
-          <p class="legal-note">Thoughtful, independent apps from NextFlow Apps. See our <a href="/terms-policy.html">Terms</a>, <a href="/privacy-policy.html">Privacy</a>, and <a href="/refund-policy.html">Refunds</a>.</p>
+          <p class="legal-note">Thoughtful apps from NextFlow Apps. See our <a href="/terms-policy.html">Terms</a>, <a href="/privacy-policy.html">Privacy</a>, and <a href="/refund-policy.html">Refunds</a>.</p>
         </div>
         <nav class="footer-col" aria-label="Products">
           <h4>Products</h4>
@@ -1284,5 +1290,6 @@
   <script src="/assets/js/acquisition.js" defer></script>
   <script src="/assets/js/hushflow-gallery.js" defer></script>
 
+<script src="/assets/js/product-tools.js" defer></script>
 </body>
 </html>

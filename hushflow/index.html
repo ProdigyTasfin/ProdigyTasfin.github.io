@@ -627,6 +627,7 @@
   <link rel="stylesheet" href="/assets/css/premium.css" />
   <link rel="stylesheet" href="/assets/css/hushflow-gallery.css">
   <link rel="stylesheet" href="/assets/css/hushflow-holiday.css">
+  <link rel="stylesheet" href="/assets/css/product-tools.css" />
 </head>
 
 <body class="page-product">
@@ -690,6 +691,7 @@
           <div class="actions">
             <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.tasfin.hushflow" target="_blank" rel="noopener noreferrer" data-event="product_google_play_click" data-cta-location="hero" data-app="hushflow">Install free on Google Play</a>
             <a class="btn" href="#holiday-lifetime">Explore holiday offer</a>
+            <a class="btn" href="#fix-playback">Fix music that stops</a>
             <a class="btn" href="#screenshots">See screenshots</a>
             <a class="btn" href="#features">Explore Features</a>
           </div>
@@ -758,6 +760,10 @@
       </div>
     </section>
 
+<section id="fix-playback" class="section" aria-labelledby="fix-playback-heading" data-tool-section hidden>
+  <div class="container"><div class="section-head"><h2 id="fix-playback-heading">Why does my music stop?</h2><p>Choose your phone and the problem. The steps work for any audio app, not only HushFlow.</p></div>
+  <form class="pt-card" data-tool="music-fix" hidden><div class="pt-fields"><label>My phone is a<select name="brand"><option value="samsung">Samsung Galaxy</option><option value="xiaomi">Xiaomi or Redmi</option><option value="pixel">Google Pixel</option><option value="oneplus">OnePlus</option><option value="oppo">Oppo or Realme</option><option value="motorola">Motorola</option><option value="other">Another phone</option></select></label><label>What happens<select name="issue"><option value="lock">Music stops when I lock it</option><option value="later">Music stops after a few minutes</option><option value="controls">Lock-screen controls are missing</option><option value="browser">Audio in my browser stops</option></select></label></div><div class="pt-answer" aria-live="polite"></div></form></div>
+</section>
 <!-- nextflow:product-proof -->
 <section id="screenshots" class="section product-proof hf-gallery" aria-labelledby="product-proof-heading" data-hf-gallery>
   <div class="container">
@@ -1383,7 +1389,7 @@
             <span>NextFlow Apps</span>
           </a>
           <p class="footer-tagline">Technology that respects your attention.</p>
-          <p class="legal-note">Thoughtful, independent apps from NextFlow Apps. See our <a href="/terms-policy.html">Terms</a>, <a href="/privacy-policy.html">Privacy</a>, and <a href="/refund-policy.html">Refunds</a>.</p>
+          <p class="legal-note">Thoughtful apps from NextFlow Apps. See our <a href="/terms-policy.html">Terms</a>, <a href="/privacy-policy.html">Privacy</a>, and <a href="/refund-policy.html">Refunds</a>.</p>
         </div>
         <nav class="footer-col" aria-label="Products">
           <h4>Products</h4>
@@ -1418,5 +1424,6 @@
   <script src="/assets/js/hushflow-gallery.js" defer></script>
   <script src="/assets/js/hushflow-holiday-2026.js" defer></script>
 
+<script src="/assets/js/product-tools.js" defer></script>
 </body>
 </html>

@@ -1064,6 +1064,7 @@
   </style>
   <link rel="stylesheet" href="/assets/css/site-ui.css" />
   <link rel="stylesheet" href="/assets/css/premium.css" />
+  <link rel="stylesheet" href="/assets/css/product-tools.css" />
 </head>
 
 <body class="page-guide">
@@ -1213,6 +1214,7 @@
             <!-- Section 3: Three-minute phone-use audit -->
             <section id="phone-audit">
               <h2>Start with a three-minute phone-use audit</h2>
+              <form class="pt-card" data-tool="screen-time" hidden><h3>What does scrolling add up to?</h3><p>Use the daily figure from Digital Wellbeing, or your best guess.</p><label class="pt-label"><span class="pt-range">Scrolling now <output data-out="now">2 h a day</output></span><input type="range" name="now" min="15" max="480" step="15" value="120"></label><div class="pt-numbers"><p><strong data-out="week">14 hours</strong>every week</p><p><strong data-out="year">30 days</strong>every year, day and night</p></div><label class="pt-label"><span class="pt-range">If I cut <output data-out="cut">30 min less</output></span><input type="range" name="cut" min="15" max="120" step="15" value="30"></label><div class="pt-numbers"><p><strong data-out="back">183 hours</strong>back in a year</p></div></form>
               <p>Before you try to change anything, take three minutes to understand what your current phone use actually looks like.</p>
               <h3>Step 1: Open Digital Wellbeing</h3>
               <p>Go to <strong>Settings → Digital Wellbeing &amp; parental controls</strong>. The exact menu name may vary slightly depending on your Android version or device manufacturer.</p>
@@ -1544,7 +1546,7 @@
             <h2 id="author-heading">About the author</h2>
 
             <p>
-              NextFlow Apps is an independent Android studio building thoughtful tools for focus, productivity, and digital wellbeing.
+              NextFlow Apps is an Android app studio building thoughtful tools for focus, productivity, and digital wellbeing.
             </p>
 
             <p>
@@ -1613,7 +1615,7 @@
             <span>NextFlow Apps</span>
           </a>
           <p class="footer-tagline">Technology that respects your attention.</p>
-          <p class="legal-note">Thoughtful, independent apps from NextFlow Apps. See our <a href="/terms-policy.html">Terms</a>, <a href="/privacy-policy.html">Privacy</a>, and <a href="/refund-policy.html">Refunds</a>.</p>
+          <p class="legal-note">Thoughtful apps from NextFlow Apps. See our <a href="/terms-policy.html">Terms</a>, <a href="/privacy-policy.html">Privacy</a>, and <a href="/refund-policy.html">Refunds</a>.</p>
         </div>
         <nav class="footer-col" aria-label="Products">
           <h4>Products</h4>
@@ -1648,5 +1650,6 @@
   <script src="/assets/js/main.js" defer></script>
   <script src="/assets/js/premium.js" defer></script>
   <script src="/assets/js/acquisition.js" defer></script>
+<script src="/assets/js/product-tools.js" defer></script>
 </body>
 </html>
