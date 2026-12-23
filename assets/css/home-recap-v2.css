@@ -1,0 +1,31 @@
+/* NextFlow Apps, 2026 studio recap */
+.recap-section{scroll-margin-top:88px;padding:64px 0}
+.recap-band{background:radial-gradient(ellipse at 92% 0,#263d78,transparent 52%),linear-gradient(155deg,#0d2245,#101c38 60%,#142a32);border:1px solid #385579;color:#fbfaf6;border-radius:25px;padding:clamp(22px,4.4vw,50px);box-shadow:0 20px 60px rgba(12,30,58,.15)}
+.recap-intro{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:32px}
+.recap-overline{display:block;color:#eaca80;font-size:.72rem;font-weight:750;text-transform:uppercase;letter-spacing:.1em;margin-bottom:13px}
+.recap-intro h2{font-size:clamp(2.2rem,5.4vw,4.2rem);line-height:1.05;letter-spacing:-.05em;max-width:16ch}
+.recap-intro h2 span{color:#f8d98e}
+.recap-intro p{color:#dbe7ef;max-width:58ch;font-size:1rem;margin:12px 0 18px}
+.recap-tag{padding:7px 11px;border:1px solid #627c97;border-radius:99px;font-size:.67rem;white-space:nowrap;color:#dfe9f3;font-weight:600}
+.recap-link{display:inline-flex;align-items:center;gap:12px;color:#ffe4a2;font-size:.88rem;font-weight:700;text-underline-offset:4px}
+.recap-layout{display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);gap:clamp(18px,4vw,40px);align-items:start}
+.recap-video,.recap-card{margin:0;min-width:0}
+.recap-video video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain;border-radius:16px;background:#0a1126;border:1px solid #657898}
+.recap-video figcaption,.recap-card figcaption{display:flex;flex-direction:column;gap:4px;padding:10px 3px;font-size:.8rem;line-height:1.45}
+.recap-video figcaption span,.recap-card figcaption span,.recap-muted,.recap-source,.recap-counter{color:#c4d0df;font-size:.8rem}
+.recap-stories-head{display:flex;justify-content:space-between;align-items:end;gap:12px}
+.recap-stories-head h3{font-size:clamp(1.2rem,3vw,1.65rem);margin:0}
+.recap-stories-head .recap-overline{margin-bottom:8px}
+.recap-actions{display:flex;gap:8px}
+.recap-actions[hidden]{display:none}
+.recap-actions button{border:1px solid #647d9b;color:#fff;background:#203954;border-radius:10px;min-width:42px;min-height:42px;font-size:1.15rem;cursor:pointer}
+.recap-actions button:disabled{opacity:.4;cursor:default}
+.recap-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 10px;scrollbar-color:#7290b1 #1c314d}
+.recap-track .recap-card{flex:0 0 calc(50% - 8px);scroll-snap-align:start;display:block}
+.recap-card img{width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;border-radius:13px;display:block;background:#fff}
+.recap-counter{margin:4px 0}
+.recap-source{border-top:1px solid #41516d;margin-top:15px;padding-top:12px;line-height:1.55}
+.recap-track:focus-visible,.recap-section button:focus-visible,.recap-link:focus-visible{outline:2px solid #eecd7d;outline-offset:3px}
+@media(max-width:800px){.recap-layout{grid-template-columns:1fr}.recap-feature{max-width:330px;width:100%;margin-inline:auto}.recap-intro{flex-wrap:wrap}.recap-tag{display:none}}
+@media(max-width:520px){.recap-section{padding:42px 0}.recap-band{padding:18px;border-radius:18px}.recap-intro{margin-bottom:22px}.recap-track .recap-card{flex-basis:83%}}
+@media(prefers-reduced-motion:reduce){.recap-section *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
