@@ -25,7 +25,14 @@
 .hush-holiday-countries li { display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 12px; border-bottom:1px solid rgba(255,255,255,.15); padding:6px 0; color:var(--holiday-muted); font-size:.86rem; }
 .hush-holiday-countries strong { color:var(--holiday-ink); font-variant-numeric:tabular-nums; }
 .hush-holiday-video { margin:0 auto; width:min(100%,300px); }
-.hush-holiday-video video { width:100%; display:block; aspect-ratio:9/16; border-radius:18px; background:#1a1324; border:1px solid #69434e; object-fit:contain; }
+.hush-holiday-player { width:100%; aspect-ratio:9/16; border-radius:18px; overflow:hidden; background:#1a1324; border:1px solid #69434e; }
+.hush-holiday-player iframe { display:block; width:100%; height:100%; border:0; }
+.hush-holiday-play { display:flex; flex-direction:column; gap:.7rem; align-items:center; justify-content:center; width:100%; height:100%; padding:24px; text-align:center; text-decoration:none; color:#fff9f4; background:radial-gradient(ellipse at 35% 20%,#68424b,transparent 58%),linear-gradient(160deg,#321c33,#131221); }
+.hush-holiday-play strong { font-size:1.25rem; line-height:1.25; }
+.hush-holiday-play small { color:var(--holiday-muted); line-height:1.4; }
+.hush-holiday-play-icon { display:grid; place-items:center; background:#ffe0be; color:#211324; width:64px; height:64px; border-radius:50%; font-size:1.3rem; padding-left:3px; }
+.hush-holiday-play:focus-visible { outline-offset:-5px; }
+.hush-holiday-video figcaption a { color:#ffe0be; text-underline-offset:3px; }
 .hush-holiday-video figcaption { color:var(--holiday-muted); font-size:.8rem; margin:10px 0 0; }
 .hush-holiday-monthly { margin-top:22px; border-top:1px solid rgba(255,255,255,.16); padding-top:18px; }
 .hush-holiday-monthly h3 { color:var(--holiday-ink); font-size:1.2rem; margin:0 0 6px; }
