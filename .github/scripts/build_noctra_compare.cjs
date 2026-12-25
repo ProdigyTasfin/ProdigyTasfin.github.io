@@ -59,6 +59,7 @@ ${plans.needs.map((n) => `          <p>${esc(n)}</p>`).join('\n')}
       </div>
     </section>`;
 
+/* The source links in the JSON are our own record. They are not shown on the page. */
 const products = [blockers.own, ...blockers.others];
 const forRival = (p) => (p === blockers.own ? '' : ` data-for="${p.id}"`);
 const blockersHtml = `<section id="compare" class="section nc-blockers" aria-labelledby="compare-heading" data-nc="blocker" data-selected="${blockers.selected}">
@@ -82,10 +83,6 @@ ${blockers.rows.map((r) => `            <tr role="row"><th scope="row" role="row
         <div class="nc-notes">
           <p>Checked ${esc(blockers.checked)} on each product's official website. Features and prices can change. Noctra is not affiliated with these products. Names belong to their owners.</p>
         </div>
-        <h3 class="nc-source-title">Sources</h3>
-        <dl class="nc-sources">
-${blockers.others.map((p) => `          <div><dt>${esc(p.name)}</dt><dd><ul>${p.sources.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.label)}</a></li>`).join('')}</ul></dd></div>`).join('\n')}
-        </dl>
       </div>
     </section>`;
 
