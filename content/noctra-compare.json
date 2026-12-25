@@ -1,0 +1,74 @@
+{
+  "about": "Single source for the plan, blocker and What's new sections on /noctra/. Edit here, then run: node .github/scripts/build_noctra_compare.cjs",
+  "appUpdate": "These limits and features come with the next Noctra update, version 4.1.0. Until it is on Google Play, the app you install may be different.",
+  "plans": {
+    "selected": "lifetime",
+    "free": { "id": "free", "name": "Free" },
+    "paid": [
+      { "id": "premium", "name": "Premium", "billing": "Monthly or yearly", "benefits": ["20 block schedules", "64 app limits", "30m Sentinel", "7 recovery rooms"] },
+      { "id": "sanctuary", "name": "Sanctuary", "billing": "Monthly or yearly", "benefits": ["All of Premium", "8h Sentinel", "8h Boredom Box", "All 11 recovery rooms"] },
+      { "id": "lifetime", "name": "Lifetime", "billing": "One-time purchase", "benefits": ["All of Sanctuary", "Adult Shield", "Website blocking", "Pay once, keep it"] }
+    ],
+    "rows": [
+      { "feature": "Block schedules", "free": "3", "premium": "20", "sanctuary": "20", "lifetime": "20" },
+      { "feature": "Daily app limits", "free": "3", "premium": "64", "sanctuary": "64", "lifetime": "64" },
+      { "feature": "Longest Sentinel, no early exit", "free": "15m", "premium": "30m", "sanctuary": "8h", "lifetime": "8h" },
+      { "feature": "Longest Boredom Box", "free": "30m", "premium": "1h 30m", "sanctuary": "8h", "lifetime": "8h" },
+      { "feature": "Recovery rooms", "free": "3", "premium": "7", "sanctuary": "11", "lifetime": "11" },
+      { "feature": "Focus patterns and weekly report", "free": false, "premium": true, "sanctuary": true, "lifetime": true },
+      { "feature": "Adult Shield and website blocking", "free": false, "premium": false, "sanctuary": false, "lifetime": true }
+    ],
+    "billingNote": "Premium and Sanctuary are monthly or yearly subscriptions that renew automatically until you cancel in Google Play. Lifetime is a one-time purchase. Your local price is shown in Google Play.",
+    "needs": [
+      "App blocking needs Android Accessibility permission. App limits need Usage Access.",
+      "Website blocking needs Lifetime with Adult Shield turned on. Adult Shield covers supported adult domains, not every site. Another VPN, custom Private DNS or a browser's Secure DNS can affect it."
+    ]
+  },
+  "blockers": {
+    "checked": "26 December 2026",
+    "selected": "opal",
+    "own": { "id": "noctra", "name": "Noctra", "fits": "firm blocking plus calm recovery, with a one-time option, on Android." },
+    "others": [
+      { "id": "opal", "name": "Opal", "fits": "one tool across iPhone, Android and Mac.", "sources": [
+        { "label": "Pricing", "url": "https://opalapp.com/pricing" },
+        { "label": "Opal Pro cost and features", "url": "https://help.opalapp.com/article/how-much-does-opal-pro-cost-and-what-does-it-give-me" },
+        { "label": "Blocking apps", "url": "https://help.opalapp.com/article/how-do-i-block-apps-with-opal" },
+        { "label": "Blocking adult websites", "url": "https://help.opalapp.com/article/how-to-block-adult-websites" }
+      ] },
+      { "id": "appblock", "name": "AppBlock", "fits": "website blocking and many kinds of schedule on Android.", "sources": [
+        { "label": "Home page", "url": "https://appblock.app/" },
+        { "label": "Premium", "url": "https://appblock.app/premium" },
+        { "label": "Blocking websites on Android", "url": "https://appblock.app/how-to-block-websites-on-android/" },
+        { "label": "Blocking adult websites on Android", "url": "https://appblock.app/how-to-block-adult-betting-or-distracting-websites-on-android/" }
+      ] },
+      { "id": "one-sec", "name": "one sec", "fits": "a short pause before an app opens.", "sources": [
+        { "label": "FAQ", "url": "https://one-sec.app/faq/" },
+        { "label": "Free and Pro", "url": "https://tutorials.one-sec.app/en/articles/3036418" }
+      ] }
+    ],
+    "rows": [
+      { "feature": "What the free plan includes", "noctra": "3 schedules, 3 app limits, 15m Sentinel", "opal": "3 rules, app blocking, basic timers", "appblock": "Free plan with limits", "one-sec": "Works with one app" },
+      { "feature": "Block with no early exit", "noctra": "Sentinel, on every plan including Free", "opal": "Hard Mode, in Pro", "appblock": "Strict Mode, time-limited on Free, unlimited in Premium", "one-sec": "Strict block, in Pro" },
+      { "feature": "Schedules", "noctra": "Yes, 3 on Free", "opal": "Yes, as rules", "appblock": "Yes", "one-sec": "Yes, in Pro" },
+      { "feature": "Block your own websites on Android", "noctra": "Lifetime only, through Adult Shield", "opal": "Website blocking offered, Android not confirmed", "appblock": "Yes", "one-sec": "No, browser extension on desktop" },
+      { "feature": "Adult content blocking", "noctra": "Adult Shield, in Lifetime", "opal": "On iOS", "appblock": "Yes, in Premium", "one-sec": "Basic on Free, strict in Pro" },
+      { "feature": "One-time lifetime price", "noctra": "Yes, local price in Google Play", "opal": "$399.99", "appblock": "$89.99", "one-sec": "€99.99, varies by region" },
+      { "feature": "Platforms", "noctra": "Android", "opal": "iPhone, iPad, Android and Mac", "appblock": "Android, iOS and browser extensions", "one-sec": "iOS, Android and a desktop browser extension" }
+    ]
+  },
+  "whatsNew": [
+    { "title": "Schedules for selected apps", "text": "By day and hour." },
+    { "title": "Daily limits for each app" },
+    { "title": "Sentinel on every plan" },
+    { "title": "Your own website list", "text": "With Adult Shield, in Lifetime." },
+    { "title": "Share your week with an accountability partner", "text": "You send it yourself, and it contains totals only, never app names." },
+    { "title": "Clearer Statistics and Plans" }
+  ],
+  "featureList": [
+    "App blocking with Android Accessibility permission",
+    "Free: 3 block schedules, 3 daily app limits, Sentinel up to 15 minutes, Boredom Box up to 30 minutes, 3 recovery rooms",
+    "Premium: 20 block schedules, 64 daily app limits, Sentinel up to 30 minutes, 7 recovery rooms, focus patterns and weekly report",
+    "Sanctuary: all of Premium, with Sentinel and Boredom Box up to 8 hours and all 11 recovery rooms",
+    "Lifetime: all of Sanctuary, plus Adult Shield for supported adult domains and website blocking, as a one-time purchase"
+  ]
+}
