@@ -127,3 +127,12 @@ For every priority page, compare impressions, clicks, CTR, average position and 
 - Google Play facts checked in December 2026: HushFlow 4.4 stars from 10 reviews and 500+ downloads. No rating schema was added.
 - Interactive tools: playback troubleshooter (HushFlow and the screen-off guide), pause demo and scrolling calculator (Noctra and the doomscrolling guide), browser focus timer (Temvica and the Pomodoro guide), bilingual tuition calculator (Porai) and a help router (Support). They store and send nothing.
 - One visual system: `assets/css/theme-2026.css` carries the homepage palette to every page that uses `premium.css` (load it last). `assets/js/site-2026.js` adds the finder dialog, app screen picker, section links and FAQ search. `assets/data/site-index.json` lists finder answers; update it when adding a guide or question.
+
+# December 25, 2026: help people find the right app
+
+- Search Console, November 26 to December 23: 180 clicks, 24,788 impressions, position 6.8. The screen-off guide brought 151 of the clicks. App searches such as "screen off music player" (position 8.0) and "screen off music app download" (8.9) had no matching title.
+- Nine guides now show a short app note with a Google Play link right after the answer. Play links carry a `referrer` campaign for each guide.
+- HushFlow title and heading use "screen off music player". The Noctra title says "app blocker". The sleep timer guide title matches "make music stop after a certain time".
+- New guide: `/articles/new-year-screen-time-resolution/` (Noctra). It owns the New Year intent; the detox plan stays the seven-day student plan.
+- Noctra's Christmas price for India was wrong on the page. It now shows ₹499.00, as in Google Play.
+- `data-show-from` and `data-show-until` hide a dated note outside its dates (`assets/js/site-2026.js`).
