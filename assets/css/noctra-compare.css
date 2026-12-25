@@ -46,12 +46,6 @@
 .nc-notes{max-width:78ch;margin-top:18px}
 .nc-notes p{margin:0 0 10px;color:var(--nf-secondary);font-size:.94rem}
 .nc-notes a{color:var(--nf-accent);font-weight:600;text-underline-offset:3px}
-.nc-source-title{margin:22px 0 10px;font-size:1.08rem}
-.nc-sources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 28px;margin:0}
-.nc-sources dt{font-weight:700}
-.nc-sources dd{margin:0}
-.nc-sources ul{margin:0;padding:0;list-style:none}
-.nc-sources a{display:inline-block;padding:6px 0;color:var(--nf-accent);font-size:.94rem;font-weight:600;line-height:1.4;text-underline-offset:3px}
 .nc-fit{margin:0 0 32px;max-width:900px}
 .nc-fit>div{display:grid;grid-template-columns:13rem 1fr;gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--nf-line-strong)}
 .nc-fit dt{font-weight:740}
@@ -99,7 +93,6 @@
   .nc-blocker-table thead th:first-child{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%)}
 }
 @media(max-width:760px){
-  .nc-sources{grid-template-columns:1fr}
   .nc-choose{grid-template-columns:1fr}
   .nc-benefits ul{grid-template-columns:1fr 1fr}
 }
