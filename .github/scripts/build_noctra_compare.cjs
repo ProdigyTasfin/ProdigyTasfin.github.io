@@ -64,9 +64,12 @@ const forRival = (p) => (p === blockers.own ? '' : ` data-for="${p.id}"`);
 const blockersHtml = `<section id="compare" class="section nc-blockers" aria-labelledby="compare-heading" data-nc="blocker" data-selected="${blockers.selected}">
       <div class="container">
         <div class="section-head">
-          <h2 id="compare-heading">Noctra and other blockers</h2>
-          <p>Different apps suit different people. This is what each one states on its own website.</p>
+          <h2 id="compare-heading">Why choose Noctra</h2>
+          <p>See where Noctra stands out next to Opal, AppBlock and one sec.</p>
         </div>
+        <dl class="nc-fit">
+${blockers.why.map((w) => `          <div><dt>${esc(w.title)}</dt><dd>${esc(w.text)}</dd></div>`).join('\n')}
+        </dl>
         ${selector('noctra-blocker', 'Compare Noctra with', blockers.others, blockers.selected)}
         <p class="nc-sr" role="status" data-nc-status></p>
         <table class="nc-table nc-blocker-table" role="table">
@@ -82,10 +85,6 @@ ${blockers.rows.map((r) => `            <tr role="row"><th scope="row" role="row
         <h3 class="nc-source-title">Sources</h3>
         <dl class="nc-sources">
 ${blockers.others.map((p) => `          <div><dt>${esc(p.name)}</dt><dd><ul>${p.sources.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.label)}</a></li>`).join('')}</ul></dd></div>`).join('\n')}
-        </dl>
-        <h3 class="nc-fit-title">Which one fits you?</h3>
-        <dl class="nc-fit">
-${products.map((p) => `          <div><dt>${esc(p.name)}</dt><dd>${esc(p.fits.charAt(0).toUpperCase() + p.fits.slice(1))}</dd></div>`).join('\n')}
         </dl>
       </div>
     </section>`;

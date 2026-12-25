@@ -52,9 +52,8 @@
 .nc-sources dd{margin:0}
 .nc-sources ul{margin:0;padding:0;list-style:none}
 .nc-sources a{display:inline-block;padding:6px 0;color:var(--nf-accent);font-size:.94rem;font-weight:600;line-height:1.4;text-underline-offset:3px}
-.nc-fit-title{margin:36px 0 6px;font-size:1.5rem}
-.nc-fit{margin:0;max-width:900px}
-.nc-fit>div{display:grid;grid-template-columns:8rem 1fr;gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--nf-line-strong)}
+.nc-fit{margin:0 0 32px;max-width:900px}
+.nc-fit>div{display:grid;grid-template-columns:13rem 1fr;gap:4px 20px;padding:14px 0;border-bottom:1px solid var(--nf-line-strong)}
 .nc-fit dt{font-weight:740}
 .nc-fit dd{margin:0;color:var(--nf-secondary)}
 
