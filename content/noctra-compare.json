@@ -27,33 +27,33 @@
   "blockers": {
     "checked": "26 December 2026",
     "selected": "opal",
-    "own": { "id": "noctra", "name": "Noctra", "fits": "firm blocking plus calm recovery, with a one-time option, on Android." },
+    "own": { "id": "noctra", "name": "Noctra" },
     "others": [
-      { "id": "opal", "name": "Opal", "fits": "one tool across iPhone, Android and Mac.", "sources": [
+      { "id": "opal", "name": "Opal", "sources": [
         { "label": "Pricing", "url": "https://opalapp.com/pricing" },
         { "label": "Opal Pro cost and features", "url": "https://help.opalapp.com/article/how-much-does-opal-pro-cost-and-what-does-it-give-me" },
-        { "label": "Blocking apps", "url": "https://help.opalapp.com/article/how-do-i-block-apps-with-opal" },
-        { "label": "Blocking adult websites", "url": "https://help.opalapp.com/article/how-to-block-adult-websites" }
+        { "label": "Blocking apps", "url": "https://help.opalapp.com/article/how-do-i-block-apps-with-opal" }
       ] },
-      { "id": "appblock", "name": "AppBlock", "fits": "website blocking and many kinds of schedule on Android.", "sources": [
+      { "id": "appblock", "name": "AppBlock", "sources": [
         { "label": "Home page", "url": "https://appblock.app/" },
-        { "label": "Premium", "url": "https://appblock.app/premium" },
-        { "label": "Blocking websites on Android", "url": "https://appblock.app/how-to-block-websites-on-android/" },
-        { "label": "Blocking adult websites on Android", "url": "https://appblock.app/how-to-block-adult-betting-or-distracting-websites-on-android/" }
+        { "label": "Premium", "url": "https://appblock.app/premium" }
       ] },
-      { "id": "one-sec", "name": "one sec", "fits": "a short pause before an app opens.", "sources": [
+      { "id": "one-sec", "name": "one sec", "sources": [
         { "label": "FAQ", "url": "https://one-sec.app/faq/" },
         { "label": "Free and Pro", "url": "https://tutorials.one-sec.app/en/articles/3036418" }
       ] }
     ],
+    "why": [
+      { "title": "Firm when you need it", "text": "Sentinel has no early exit, and it comes with every plan, even Free." },
+      { "title": "Calm after the block", "text": "Recovery rooms give you a quiet place to go instead of the feed. Lifetime opens all 11." },
+      { "title": "Pay once", "text": "Lifetime is one payment, with no subscription to renew." },
+      { "title": "Websites too", "text": "Lifetime adds Adult Shield for supported adult domains and your own website list." }
+    ],
     "rows": [
       { "feature": "What the free plan includes", "noctra": "3 schedules, 3 app limits, 15m Sentinel", "opal": "3 rules, app blocking, basic timers", "appblock": "Free plan with limits", "one-sec": "Works with one app" },
       { "feature": "Block with no early exit", "noctra": "Sentinel, on every plan including Free", "opal": "Hard Mode, in Pro", "appblock": "Strict Mode, time-limited on Free, unlimited in Premium", "one-sec": "Strict block, in Pro" },
-      { "feature": "Schedules", "noctra": "Yes, 3 on Free", "opal": "Yes, as rules", "appblock": "Yes", "one-sec": "Yes, in Pro" },
-      { "feature": "Block your own websites on Android", "noctra": "Lifetime only, through Adult Shield", "opal": "Website blocking offered, Android not confirmed", "appblock": "Yes", "one-sec": "No, browser extension on desktop" },
-      { "feature": "Adult content blocking", "noctra": "Adult Shield, in Lifetime", "opal": "On iOS", "appblock": "Yes, in Premium", "one-sec": "Basic on Free, strict in Pro" },
-      { "feature": "One-time lifetime price", "noctra": "Yes, local price in Google Play", "opal": "$399.99", "appblock": "$89.99", "one-sec": "€99.99, varies by region" },
-      { "feature": "Platforms", "noctra": "Android", "opal": "iPhone, iPad, Android and Mac", "appblock": "Android, iOS and browser extensions", "one-sec": "iOS, Android and a desktop browser extension" }
+      { "feature": "Schedules", "noctra": "Yes, on every plan including Free", "opal": "Yes, as rules", "appblock": "Yes", "one-sec": "Yes, in Pro" },
+      { "feature": "One-time lifetime price", "noctra": "$79.99 regular US price", "opal": "$399.99", "appblock": "$89.99", "one-sec": "€99.99, varies by region" }
     ]
   },
   "whatsNew": [
