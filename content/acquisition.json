@@ -103,6 +103,7 @@
       "end_headline": "Plan your next coding focus block.",
       "end_description": "Try a Temvica timer for one well-defined coding task, then adjust the interval to fit the work."
     },
+    "new-year-screen-time-resolution": {"app": "noctra", "intent": "new-year"},
     "how-to-stop-scrolling-at-night": {"app": "noctra", "intent": "night-scrolling"},
     "how-to-study-without-checking-your-phone": {"app": "temvica", "intent": "study-without-phone"}
   }

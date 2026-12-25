@@ -66,4 +66,7 @@
   }
   const reveal = () => { const d = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (d && d.matches('details')) { d.hidden = false; d.open = true; d.scrollIntoView(); } };
   addEventListener('hashchange', reveal); reveal();
+
+  // Show dated notes only while they are true.
+  $$('[data-show-from]').forEach((el) => { const now = Date.now(); el.hidden = now < Date.parse(el.dataset.showFrom) || now >= Date.parse(el.dataset.showUntil); });
 })();
