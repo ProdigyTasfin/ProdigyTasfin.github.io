@@ -1,6 +1,6 @@
 {
   "about": "Single source for the plan, blocker and What's new sections on /noctra/. Edit here, then run: node .github/scripts/build_noctra_compare.cjs",
-  "appUpdate": "These limits and features come with the next Noctra update, version 4.1.0. Until it is on Google Play, the app you install may be different.",
+  "appUpdate": "These limits and features come with the next Noctra update. Until it is on Google Play, the app you install may be different.",
   "plans": {
     "selected": "lifetime",
     "free": { "id": "free", "name": "Free" },
