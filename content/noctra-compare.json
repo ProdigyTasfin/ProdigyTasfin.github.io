@@ -51,8 +51,10 @@
     ],
     "rows": [
       { "feature": "What the free plan includes", "noctra": "3 schedules, 3 app limits, 15m Sentinel", "opal": "3 rules, app blocking, basic timers", "appblock": "Free plan with limits", "one-sec": "Works with one app" },
-      { "feature": "Block with no early exit", "noctra": "Sentinel, on every plan including Free", "opal": "Hard Mode, in Pro", "appblock": "Strict Mode, time-limited on Free, unlimited in Premium", "one-sec": "Strict block, in Pro" },
-      { "feature": "Schedules", "noctra": "Yes, on every plan including Free", "opal": "Yes, as rules", "appblock": "Yes", "one-sec": "Yes, in Pro" },
+      { "feature": "More than one app on Free", "noctra": {"has": true, "text": ""}, "opal": {"has": true, "text": ""}, "appblock": {"has": true, "text": ""}, "one-sec": {"has": false, "text": "One app only"} },
+      { "feature": "No early exit block on Free", "noctra": {"has": true, "text": "Sentinel, up to 15m"}, "opal": {"has": false, "text": "Only in Pro"}, "appblock": {"has": true, "text": "Strict Mode, time-limited"}, "one-sec": {"has": false, "text": "Only in Pro"} },
+      { "feature": "Schedules on Free", "noctra": {"has": true, "text": "3 schedules"}, "opal": {"has": true, "text": "As rules"}, "appblock": {"has": true, "text": ""}, "one-sec": {"has": false, "text": "Only in Pro"} },
+      { "feature": "Cinematic recovery rooms", "noctra": {"has": true, "text": "3 on Free, 11 in Lifetime"}, "opal": {"has": false, "text": ""}, "appblock": {"has": false, "text": ""}, "one-sec": {"has": false, "text": ""} },
       { "feature": "One-time lifetime price", "noctra": "$79.99 regular US price", "opal": "$399.99", "appblock": "$89.99", "one-sec": "€99.99, varies by region" }
     ]
   },

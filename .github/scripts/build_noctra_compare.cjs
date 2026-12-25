@@ -11,7 +11,12 @@ const esc = (value) => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;'
 const icon = '<svg class="nc-check" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false"><path d="m4 10.5 4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const store = 'https://play.google.com/store/apps/details?id=com.tasfin.noctra';
 
+const cross = '<svg class="nc-cross" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false"><path d="m5 5 10 10M15 5 5 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
+
 function value(cell) {
+  if (cell && typeof cell === 'object') {
+    return `<span class="nc-mark">${cell.has ? icon : cross}<span><span class="nc-sr">${cell.has ? 'Yes' : 'No'}${cell.text ? ', ' : ''}</span>${esc(cell.text)}</span></span>`;
+  }
   if (cell === true) return `${icon}<span class="nc-sr">Yes</span>`;
   if (cell === false) return '<span class="nc-dash" aria-hidden="true">–</span><span class="nc-sr">No</span>';
   if (cell === undefined) throw new Error('Missing cell in content/noctra-compare.json');
@@ -81,7 +86,7 @@ ${blockers.rows.map((r) => `            <tr role="row"><th scope="row" role="row
           </tbody>
         </table>
         <div class="nc-notes">
-          <p>Checked ${esc(blockers.checked)} on each product's official website. Features and prices can change. Noctra is not affiliated with these products. Names belong to their owners.</p>
+          <p>Checked ${esc(blockers.checked)} on each product's official website. Features and prices can change. A cross means the feature is not listed there for that plan. Noctra is not affiliated with these products. Names belong to their owners.</p>
         </div>
       </div>
     </section>`;

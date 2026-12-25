@@ -23,6 +23,9 @@
 .nc-benefits h3{margin:0 0 14px;font-size:1.5rem}
 .nc-benefits ul{display:grid;gap:10px 20px;margin:0;padding:0;list-style:none}
 .nc-benefits li{display:flex;gap:10px;align-items:flex-start;color:var(--nf-text);font-weight:600;line-height:1.4}
+/* Tick or cross with its short note. */
+.nc-mark{display:flex;gap:8px;align-items:flex-start}
+.nc-cross{flex:none;color:var(--nf-muted)}
 .nc-check{flex:none;color:var(--nf-success);vertical-align:middle}
 
 .nc-table{width:100%;border-collapse:separate;border-spacing:0;font-variant-numeric:tabular-nums}
