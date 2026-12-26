@@ -680,6 +680,28 @@
         transition: none;
       }
     }
+
+    .tv-new .feature img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 9 / 13;
+      object-fit: cover;
+      object-position: top;
+      border-radius: 13px;
+      margin-bottom: 1.1rem;
+    }
+
+    @media (max-width: 820px) {
+      .tv-new .feature img {
+        max-width: 320px;
+        margin-inline: auto;
+      }
+    }
+
+    .tv-new .feature > :last-child {
+      margin-bottom: 0;
+    }
   </style>
   <link rel="stylesheet" href="/assets/css/site-ui.css" />
   <link rel="stylesheet" href="/assets/css/premium.css" />
@@ -768,7 +790,63 @@
         <div class="visual nf-screens" data-screens><div class="nf-screens-top"><img class="visual-icon" src="https://play-lh.googleusercontent.com/Fx2cq8MpuyWjgUJbfcfjk_Nv0rL2Srlh1DeVwB_i0mQE0wp_CD0aT5Vu8bZ1qYFGu_m50FTmdUOowYNZljqcyg=w480-h960-rw" width="512" height="512" alt="" loading="eager" decoding="async" /><div><strong>Temvica</strong><span>Study planner · Pomodoro · Offline AI</span></div></div><div class="nf-screens-stage"><img src="/assets/temvica/gallery/temvica-1-timer-640.webp" alt="Temvica Focus mode on Android with a 25-minute timer, Physics Revision task and five-minute break." width="640" height="1138" fetchpriority="high"><div class="nf-screens-tabs" role="group" aria-label="App screens"><button type="button" data-src="/assets/temvica/gallery/temvica-1-timer-640.webp" data-alt="Temvica Focus mode on Android with a 25-minute timer, Physics Revision task and five-minute break." data-title="25-minute Pomodoro focus timer" aria-label="25-minute Pomodoro focus timer" aria-pressed="true"><img src="/assets/temvica/gallery/temvica-1-timer-160.webp" alt="" width="160" height="284" loading="lazy"></button><button type="button" data-src="/assets/temvica/gallery/temvica-2-today-640.webp" data-alt="Temvica Today screen showing minutes focused, blocks completed, due tasks and an upcoming Java exam." data-title="See today’s study priorities" aria-label="See today’s study priorities" aria-pressed="false"><img src="/assets/temvica/gallery/temvica-2-today-160.webp" alt="" width="160" height="284" loading="lazy"></button><button type="button" data-src="/assets/temvica/gallery/temvica-3-planner-640.webp" data-alt="Temvica student planner with course and exam tabs, an Add exam button and Java Programming exam date." data-title="Semester and exam planner" aria-label="Semester and exam planner" aria-pressed="false"><img src="/assets/temvica/gallery/temvica-3-planner-160.webp" alt="" width="160" height="284" loading="lazy"></button><button type="button" data-src="/assets/temvica/gallery/temvica-4-tasks-640.webp" data-alt="Temvica New task screen showing a Physics Revision title, description, linked note, due date and priority." data-title="Plan specific study tasks" aria-label="Plan specific study tasks" aria-pressed="false"><img src="/assets/temvica/gallery/temvica-4-tasks-160.webp" alt="" width="160" height="284" loading="lazy"></button><button type="button" data-src="/assets/temvica/gallery/temvica-5-modes-640.webp" data-alt="Two Temvica timers shown in Flow mode at 45 minutes and Deep mode at 90 minutes." data-title="Four timer modes" aria-label="Four timer modes" aria-pressed="false"><img src="/assets/temvica/gallery/temvica-5-modes-160.webp" alt="" width="160" height="284" loading="lazy"></button></div></div><p class="nf-screens-caption" aria-live="polite">25-minute Pomodoro focus timer</p></div>
       </div>
     </section></div>
-  <nav class="nf-jump" aria-label="On this page"><div class="container"><a href="#focus-timer">Timer</a><a href="#screenshots">Screenshots</a><a href="#features">Features</a><a href="#plans">Plans</a><a href="#faq">Questions</a><a href="#related-guides">Guides</a></div></nav>
+  <nav class="nf-jump" aria-label="On this page"><div class="container"><a href="#whats-new">New in 4.0.0</a><a href="#focus-timer">Timer</a><a href="#screenshots">Screenshots</a><a href="#features">Features</a><a href="#plans">Plans</a><a href="#faq">Questions</a><a href="#related-guides">Guides</a></div></nav>
+
+<!-- temvica-4: What's new -->
+<section id="whats-new" class="section tv-new" aria-labelledby="whats-new-heading">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="whats-new-heading">What's new in Temvica 4.0.0</h2>
+      <p>One app for students, parents and teachers. This update is coming to Google Play. Until it arrives, the app you install may be different.</p>
+    </div>
+    <div class="grid feature-grid">
+      <article class="feature">
+        <img src="/assets/temvica/whats-new/temvica-4-friends.webp" alt="Study with friends in Temvica 4.0.0: a leaderboard for two friends above their shared list of physics topics." width="640" height="964" loading="lazy" decoding="async">
+        <h3>Study with friends</h3>
+        <ul>
+          <li>Share one syllabus and tick off topics as you finish them</li>
+          <li>See who completes it first</li>
+          <li>Talk it through in the group chat</li>
+          <li>Report a message or block someone at any time</li>
+        </ul>
+      </article>
+      <article class="feature">
+        <img src="/assets/temvica/whats-new/temvica-4-parent.webp" alt="Parent mode in Temvica 4.0.0: a chart of focus minutes for the last 7 days, with topics mastered and exam dates for two subjects." width="640" height="1288" loading="lazy" decoding="async">
+        <h3>Parent mode</h3>
+        <ul>
+          <li>See study time today and over the last 7 days</li>
+          <li>Know if the syllabus will be ready before the exam</li>
+          <li>Set a weekly goal with a reward, and send a kind word</li>
+          <li>Your child invites you and can stop at any time. Notes, tasks and chats stay private</li>
+        </ul>
+      </article>
+      <article class="feature">
+        <img src="/assets/temvica/whats-new/temvica-4-teacher.webp" alt="Teacher mode in Temvica 4.0.0: weak topics for a physics batch, showing how many students are stuck, unsure or can do each one." width="640" height="1288" loading="lazy" decoding="async">
+        <h3>Teacher mode</h3>
+        <ul>
+          <li>Weak topics: what most students find hard comes first</li>
+          <li>Live test: everyone writes on paper at the same time, then compares</li>
+          <li>Night room: see who is studying, from their focus timers</li>
+          <li>Only your own batch. Notes, tasks and chats stay private</li>
+        </ul>
+      </article>
+      <article class="feature">
+        <h3>Start fresh</h3>
+        <p>Too much work piled up? One tap turns it into a calm new plan for the coming days.</p>
+      </article>
+      <article class="feature">
+        <h3>Notebook Test</h3>
+        <p>Close the book, write what you remember, then compare. The topic comes back after 1, 3 and 7 days.</p>
+      </article>
+      <article class="feature">
+        <h3>Now in 8 languages</h3>
+        <p>English, Spanish, French, Turkish, Indonesian, Hindi, Arabic and Bangla.</p>
+      </article>
+    </div>
+    <p class="setup-help">Free to start: study with 1 friend, connect 1 child, or teach one batch of up to 10 students. Names in the screenshots are sample data.</p>
+  </div>
+</section>
+<!-- /temvica-4 -->
 
 <section id="focus-timer" class="section" aria-labelledby="focus-timer-heading" data-tool-section hidden>
   <div class="container"><div class="section-head"><h2 id="focus-timer-heading">Start a session right here</h2><p>A free study timer in your browser. Keep this tab open while it runs.</p></div>
