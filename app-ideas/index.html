@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Have an App Idea or a Problem? We May Build It | NextFlow Apps</title>
+  <meta name="description" content="Tell us a problem or an app idea for free. NextFlow Apps turns real problems into Android apps and features. If we can solve yours well, we build it." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="canonical" href="https://nextflow-apps.com/app-ideas/" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/favicon-48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-touch-icon.png">
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Have an App Idea or a Problem? We May Build It | NextFlow Apps" />
+  <meta property="og:description" content="Tell us a problem or an app idea for free. NextFlow Apps turns real problems into Android apps and features. If we can solve yours well, we build it." />
+  <meta property="og:url" content="https://nextflow-apps.com/app-ideas/" />
+  <meta property="og:site_name" content="NextFlow Apps" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://play-lh.googleusercontent.com/lvFkWLsizysi67XgOj8trYQFjJnMq87RYXSAXNzyc6sT3pG9cLYKr8G3yX2s__RmFw=w7680-h4320-rw" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+
+  <script>
+    (() => {
+      let preference = 'system';
+      try { preference = localStorage.getItem('nextflow-theme') || 'system'; } catch (_) {}
+      const dark = preference === 'dark' || (preference !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    })();
+  </script>
+
+  <style>
+    :root {
+      --bg: var(--nf-card);
+      --text: var(--nf-text);
+      --secondary: var(--nf-secondary);
+      --muted: var(--nf-muted);
+      --line: var(--nf-line);
+      --line-strong: var(--nf-line-strong);
+      --surface: var(--nf-surface);
+      --radius: 10px
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased
+    }
+
+    a {
+      color: inherit
+    }
+
+    .container {
+      width: min(720px, calc(100% - 48px));
+      margin-inline: auto
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 12px;
+      top: 12px;
+      z-index: 20;
+      transform: translateY(-150%);
+      padding: .55rem .8rem;
+      background: var(--nf-text);
+      color: var(--nf-card);
+      border-radius: 6px;
+      text-decoration: none
+    }
+
+    .skip-link:focus {
+      transform: translateY(0)
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid var(--line);
+      background: rgba(var(--nf-card-rgb), .92);
+      backdrop-filter: blur(12px)
+    }
+
+    .nav {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: .65rem;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: -.02em;
+      text-decoration: none
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 7px;
+      background: var(--nf-text);
+      color: var(--nf-card);
+      font-size: .72rem;
+      font-weight: 700;
+      overflow: hidden
+    }
+
+    .brand-mark img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: .15rem
+    }
+
+    .nav-links a {
+      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
+      padding: .45rem .7rem;
+      border-radius: 6px;
+      color: var(--secondary);
+      font-size: .9rem;
+      font-weight: 600;
+      text-decoration: none
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--nf-text);
+      background: var(--surface)
+    }
+
+    .nav-links a[aria-current="page"] {
+      color: var(--nf-text);
+      background: var(--surface)
+    }
+
+    .menu-toggle {
+      display: none
+    }
+
+    .support-hero {
+      padding: 64px 0 32px
+    }
+
+    .support-hero h1 {
+      font-size: clamp(2.6rem, 6vw, 3.8rem);
+      font-weight: 700;
+      letter-spacing: -.04em;
+      margin: 0 0 .25rem
+    }
+
+    .support-hero .lead {
+      color: var(--secondary);
+      font-size: 1.15rem;
+      max-width: 60ch
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      margin-bottom: 1rem;
+      border: 1px solid var(--line-strong);
+      border-radius: 999px;
+      padding: .25rem .55rem;
+      color: var(--nf-secondary);
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase
+    }
+
+    .section {
+      padding: 40px 0 20px
+    }
+
+    .section:last-of-type {
+      padding-bottom: 60px
+    }
+
+    .section-head {
+      margin-bottom: 1.5rem
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 700;
+      margin: 0 0 .25rem;
+      letter-spacing: -.02em
+    }
+
+    .section-head p {
+      color: var(--secondary)
+    }
+
+    h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 1.5rem 0 .25rem;
+      letter-spacing: -.01em
+    }
+
+    p {
+      color: var(--secondary);
+      margin-bottom: .75rem;
+      max-width: 65ch
+    }
+
+    ul {
+      padding-left: 1.5rem;
+      color: var(--secondary);
+      margin: .5rem 0 .75rem
+    }
+
+    ul li {
+      margin-bottom: .3rem
+    }
+
+    a {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px
+    }
+
+    .app-tag {
+      display: inline-block;
+      font-size: .75rem;
+      font-weight: 600;
+      padding: .1rem .6rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      margin-right: .3rem
+    }
+
+    .highlight-box {
+      background: var(--surface);
+      border-left: 4px solid var(--text);
+      padding: 1rem 1.25rem;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      margin: 1rem 0
+    }
+
+    .divider {
+      height: 1px;
+      background: var(--line);
+      margin: 2.5rem 0
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: .65rem 1.5rem;
+      border: 1px solid var(--nf-text);
+      border-radius: 6px;
+      background: var(--nf-card);
+      color: var(--nf-text);
+      font-size: .92rem;
+      font-weight: 650;
+      text-decoration: none;
+      transition: transform .2s ease, background .2s ease, color .2s ease;
+      margin-top: .5rem
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      background: var(--nf-text);
+      color: var(--nf-card)
+    }
+
+    .btn.primary {
+      background: var(--nf-text);
+      color: var(--nf-card)
+    }
+
+    .btn.primary:hover {
+      background: var(--nf-text)
+    }
+
+    .btn.bmc {
+      background: var(--nf-accent);
+      border-color: var(--nf-accent);
+      color: var(--nf-text);
+      font-weight: 700
+    }
+
+    .btn.bmc:hover {
+      background: var(--nf-accent);
+      border-color: var(--nf-accent);
+      color: var(--nf-text)
+    }
+
+    .btn.bmc svg {
+      margin-right: 8px
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 1rem 0
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: .25rem;
+      font-style: normal;
+      margin-top: .5rem
+    }
+
+    .contact-details a {
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px
+    }
+
+    .site-footer {
+      padding: 42px 0;
+      background: var(--nf-surface);
+      border-top: 1px solid var(--line);
+      margin-top: 2rem
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 2rem
+    }
+
+    .footer-grid p {
+      color: var(--secondary);
+      font-size: .9rem;
+      margin-bottom: .5rem
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-content: start;
+      gap: .5rem 1rem
+    }
+
+    .footer-links a {
+      color: var(--secondary);
+      font-size: .9rem;
+      font-weight: 600;
+      text-decoration: none
+    }
+
+    .footer-links a:hover {
+      color: var(--text)
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: .6rem 1.5rem;
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background .2s, border-color .2s
+    }
+
+    .back-link:hover {
+      background: var(--surface);
+      border-color: var(--nf-line-strong)
+    }
+
+    .fade-in-up {
+      opacity: 0;
+      animation: fadeInUp .65s ease forwards
+    }
+
+    .delay-1 {
+      animation-delay: .1s
+    }
+    .delay-2 {
+      animation-delay: .2s
+    }
+    .delay-3 {
+      animation-delay: .3s
+    }
+    .delay-4 {
+      animation-delay: .4s
+    }
+    .delay-5 {
+      animation-delay: .5s
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(24px)
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--nf-text);
+      outline-offset: 3px
+    }
+
+    @media(max-width:820px) {
+      .container {
+        width: min(100% - 32px, 720px)
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+        min-height: 40px;
+        padding: .4rem .7rem;
+        border: 1px solid var(--line-strong);
+        border-radius: 6px;
+        background: var(--nf-card);
+        font-weight: 700;
+        cursor: pointer
+      }
+
+      .nav-links {
+        position: absolute;
+        inset: 72px 16px auto;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        padding: .5rem;
+        border: 1px solid var(--line-strong);
+        border-radius: 8px;
+        background: var(--nf-card);
+        box-shadow: 0 12px 28px rgba(0, 0, 0, .08)
+      }
+
+      .nav-links.is-open {
+        display: flex
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem
+      }
+
+      .btn-group {
+        flex-direction: column
+      }
+
+      .btn-group .btn {
+        width: 100%;
+        justify-content: center
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto
+      }
+
+      .fade-in-up {
+        opacity: 1;
+        animation: none
+      }
+
+      .btn {
+        transition: none
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="/assets/css/site-ui.css" />
+  <link rel="stylesheet" href="/assets/css/premium.css" />
+  <meta property="og:image:alt" content="NextFlow Apps official logo" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Have an App Idea or a Problem? We May Build It | NextFlow Apps" />
+  <meta name="twitter:description" content="Tell us a problem or an app idea for free. NextFlow Apps turns real problems into Android apps and features. If we can solve yours well, we build it." />
+  <meta name="twitter:image" content="https://play-lh.googleusercontent.com/lvFkWLsizysi67XgOj8trYQFjJnMq87RYXSAXNzyc6sT3pG9cLYKr8G3yX2s__RmFw=w7680-h4320-rw" />
+  <meta name="twitter:image:alt" content="NextFlow Apps official logo" />
+  <link rel="stylesheet" href="/assets/css/product-tools.css" />
+  <link rel="stylesheet" href="/assets/css/theme-2026.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://nextflow-apps.com/app-ideas/", "url": "https://nextflow-apps.com/app-ideas/", "name": "Have an App Idea or a Problem? We May Build It", "description": "Tell us a problem or an app idea for free. NextFlow Apps turns real problems into Android apps and features. If we can solve yours well, we build it.", "inLanguage": "en", "dateModified": "2026-12-28", "publisher": {"@type": "Organization", "name": "NextFlow Apps", "url": "https://nextflow-apps.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://nextflow-apps.com/"}, {"@type": "ListItem", "position": 2, "name": "App ideas", "item": "https://nextflow-apps.com/app-ideas/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I send an app idea for free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is no fee, no account and no sign-up. Write the problem or idea in the form on this page."}}, {"@type": "Question", "name": "Do I need to know how to code?", "acceptedAnswer": {"@type": "Answer", "text": "No. You only need to describe the problem. We work on the design and the code."}}, {"@type": "Question", "name": "Will you build every idea?", "acceptedAnswer": {"@type": "Answer", "text": "No. We are a small studio, so we choose problems that we can solve well and that many people share. We still read what you send."}}, {"@type": "Question", "name": "What kind of ideas do you look for?", "acceptedAnswer": {"@type": "Answer", "text": "Everyday problems that an Android app could make easier: study, focus, music, time, habits, family or work. Improvements to HushFlow, Noctra and Temvica are welcome too."}}, {"@type": "Question", "name": "How will I know what happened?", "acceptedAnswer": {"@type": "Answer", "text": "Leave your email in the form. We use it to ask questions or to tell you if we build it, and for nothing else."}}]}]}</script>
+</head>
+
+<body class="page-general">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/" aria-label="NextFlow Apps home">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="/assets/brand/favicon-48.png" alt="" width="32" height="32" />
+        </span>
+        <span>NextFlow Apps</span>
+      </a>
+
+
+
+      <nav id="site-menu" class="nav-links" aria-label="Primary navigation">
+        <a href="/">Home</a>
+        <a href="/hushflow/">HushFlow</a>
+        <a href="/noctra/">Noctra</a>
+        <a href="/temvica/">Temvica</a>
+        <a href="/porai/">Porai</a>
+      </nav>
+      <div class="nav-tools">
+        <a class="find-button" href="/#find-help" data-find>Find help</a>
+        <details class="theme-menu" data-theme-menu hidden>
+          <summary aria-label="Choose color theme" title="Appearance">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor"/></svg>
+          </summary>
+          <fieldset class="theme-options">
+            <legend>Appearance</legend>
+            <label><input type="radio" name="appearance" value="system" data-theme-choice /> System</label>
+            <label><input type="radio" name="appearance" value="light" data-theme-choice /> Light</label>
+            <label><input type="radio" name="appearance" value="dark" data-theme-choice /> Dark</label>
+          </fieldset>
+        </details>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Navigation menu">
+        Menu
+      </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+  <div class="nf-band">
+
+    <div class="container support-hero">
+      <span class="eyebrow">Your ideas</span>
+      <h1>Your problem could be our next app.</h1>
+      <p class="lead">We have started turning real problems into Android apps. Tell us yours. If we can solve it well, we will build it.</p>
+    </div></div>
+
+
+    <div class="container">
+
+      <section class="section" id="problem" aria-labelledby="problem-heading">
+        <h2 id="problem-heading">Send your problem or idea</h2>
+        <p>One or two sentences are enough. You do not need a plan, a design or any code.</p>
+        <form class="pt-card ask-form" data-ask="problem" action="mailto:support@nextflow-apps.com" method="post" enctype="text/plain" aria-labelledby="problem-heading">
+          <label class="pt-label">Your problem or idea<textarea name="message" rows="6" minlength="10" maxlength="3000" required placeholder="What happens, when does it happen, and how do you deal with it today?"></textarea></label>
+          <div class="pt-fields">
+            <label>Your name (optional)<input name="name" type="text" maxlength="80" autocomplete="name" /></label>
+            <label>Your email (optional)<input name="email" type="email" maxlength="160" autocomplete="email" /></label>
+          </div>
+          <label class="ask-extra" aria-hidden="true">Leave this empty<input name="website" type="text" tabindex="-1" autocomplete="off" /></label>
+          <p class="ask-note">Add your email if you want a reply. We use your email only to answer you. Please leave out passwords and card details. <a href="/privacy-policy.html">Privacy</a></p>
+          <button class="btn primary" type="submit">Send my idea</button>
+          <p class="ask-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" aria-labelledby="how-heading">
+        <h2 id="how-heading">How an idea becomes an app</h2>
+        <ol style="padding-left:1.5rem;color:var(--secondary)">
+          <li><strong>You describe the problem.</strong> What happens, when it happens, and what you do about it today.</li>
+          <li><strong>We think it through.</strong> Is it a common problem? Can an app really help? If we need more detail and you left an email, we ask you.</li>
+          <li><strong>We build and test it.</strong> It becomes a new feature in one of our apps, or a new app.</li>
+          <li><strong>We tell you.</strong> If you left an email, you hear about it when it is out.</li>
+        </ol>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" aria-labelledby="examples-heading">
+        <h2 id="examples-heading">Problems our apps already work on</h2>
+        <h3>“My music stops when the screen turns off.”</h3>
+        <p><a href="/hushflow/">HushFlow</a> plays music and podcasts with the screen off and has a sleep timer.</p>
+        <h3>“I open my phone for five minutes and lose an hour.”</h3>
+        <p><a href="/noctra/">Noctra</a> blocks distracting apps and puts a pause before the ones you choose.</p>
+        <h3>“I study, but I forget it all.”</h3>
+        <p><a href="/temvica/">Temvica</a> is a study timer and planner that helps you write from memory and review again.</p>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" aria-labelledby="good-heading">
+        <h2 id="good-heading">How to describe a problem well</h2>
+        <ul>
+          <li><strong>Say when it happens.</strong> “Every night when I plan the next day” tells us more than “planning is hard”.</li>
+          <li><strong>Say what you do now.</strong> Paper, a spreadsheet, three different apps, or nothing at all.</li>
+          <li><strong>Say who else has it.</strong> Your class, your family, people in your job.</li>
+        </ul>
+        <p>Example: “I share a flat with three people. Every month we argue about who paid for what, because we keep it in a group chat.”</p>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Questions</h2>
+        <h3>Can I send an app idea for free?</h3>
+        <p>Yes. There is no fee, no account and no sign-up. Write the problem or idea in the form on this page.</p>
+        <h3>Do I need to know how to code?</h3>
+        <p>No. You only need to describe the problem. We work on the design and the code.</p>
+        <h3>Will you build every idea?</h3>
+        <p>No. We are a small studio, so we choose problems that we can solve well and that many people share. We still read what you send.</p>
+        <h3>What kind of ideas do you look for?</h3>
+        <p>Everyday problems that an Android app could make easier: study, focus, music, time, habits, family or work. Improvements to HushFlow, Noctra and Temvica are welcome too.</p>
+        <h3>How will I know what happened?</h3>
+        <p>Leave your email in the form. We use it to ask questions or to tell you if we build it, and for nothing else.</p>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="section" aria-labelledby="rules-heading">
+        <h2 id="rules-heading">Before you send</h2>
+        <ul>
+          <li>By sending an idea, you let us use it, change it and build it, without payment. Someone else may have sent the same idea, or we may already be working on it.</li>
+          <li>Please do not send anything secret, or an idea that belongs to someone else.</li>
+          <li>We decide what we build and when.</li>
+          <li>Under 13? Please ask a parent to send it for you.</li>
+        </ul>
+        <p>Read how we handle your message in our <a href="/privacy-policy.html">privacy policy</a>.</p>
+      </section>
+
+      <a class="back-link" href="/">← Back to Home</a>
+
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="NextFlow Apps home">
+            <span class="brand-mark" aria-hidden="true"><img src="/assets/brand/favicon-48.png" alt="" width="32" height="32" /></span>
+            <span>NextFlow Apps</span>
+          </a>
+          <p class="footer-tagline">Technology that respects your attention.</p>
+          <p class="legal-note">Thoughtful apps from NextFlow Apps. See our <a href="/terms-policy.html">Terms</a>, <a href="/privacy-policy.html">Privacy</a>, and <a href="/refund-policy.html">Refunds</a>.</p>
+        </div>
+        <nav class="footer-col" aria-label="Products">
+          <h4>Products</h4>
+          <ul><li><a href="/hushflow/">HushFlow</a></li><li><a href="/noctra/">Noctra</a></li><li><a href="/temvica/">Temvica</a></li><li><a href="/porai/">Porai</a></li><li><a href="/salvera/">Salvera (paused)</a></li></ul>
+        </nav>
+        <nav class="footer-col" aria-label="Explore">
+          <h4>Explore</h4>
+          <ul><li><a href="/about.html">About</a></li><li><a href="/app-ideas/">Share an idea</a></li><li><a href="/#mission">Mission</a></li><li><a href="/#team">Team</a></li><li><a href="/#products">Products</a></li><li><a href="/articles/">Articles</a></li></ul>
+        </nav>
+        <nav class="footer-col" aria-label="Support and legal">
+          <h4>Support</h4>
+          <ul><li><a href="/support.html">Support</a></li><li><a href="/privacy-policy.html">Privacy Policy</a></li><li><a href="/refund-policy.html">Refund Policy</a></li><li><a href="/terms-policy.html">Terms &amp; Conditions</a></li></ul>
+        </nav>
+        <nav class="footer-col" aria-label="Connect">
+          <h4>Connect</h4>
+          <ul><li><a href="https://www.instagram.com/nextflow_apps/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="mailto:support@nextflow-apps.com">Email</a></li></ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> NextFlow Apps. All rights reserved.</span>
+        <span>Humans first.</span>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <script src="/assets/js/site-ui.js" defer></script>
+  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/premium.js" defer></script>
+  <script src="/assets/js/acquisition.js" defer></script>
+<script src="/assets/js/product-tools.js" defer></script>
+<script src="/assets/js/site-2026.js" defer></script>
+<script src="/assets/js/ask-form.js" defer></script>
+</body>
+</html>

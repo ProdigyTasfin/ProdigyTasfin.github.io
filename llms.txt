@@ -1,0 +1,32 @@
+# NextFlow Apps
+
+> A small studio that builds Android apps for music, focus and study. It also takes problems and app ideas from the public and builds the ones it can solve well. Led by Tasfin Hasan Sakib.
+
+All released apps are free to install from Google Play and have optional paid features. Prices differ by country, so check Google Play for the current price.
+
+## Apps
+
+- [HushFlow](https://nextflow-apps.com/hushflow/): Android music and podcast player for listening with the screen off, with a sleep timer, lyrics on supported tracks and an equalizer.
+- [Noctra](https://nextflow-apps.com/noctra/): Android app blocker that puts a 45-second pause before distracting apps, with app limits and focus sessions.
+- [Temvica](https://nextflow-apps.com/temvica/): Android study planner and Pomodoro timer with active recall and spaced review. Optional Premium adds AI study help on supported phones.
+- [Porai](https://nextflow-apps.com/porai/): tuition marketplace for Bangladesh, in development.
+
+## Share a problem or an app idea
+
+- [App ideas](https://nextflow-apps.com/app-ideas/): send a problem or an app idea for free. No account needed.
+- [About](https://nextflow-apps.com/about.html): who we are, and a form for questions.
+- [Support](https://nextflow-apps.com/support.html): help with the apps.
+
+## Guides
+
+- [Play audio with the screen off on Android](https://nextflow-apps.com/articles/how-to-play-audio-with-screen-off-android/)
+- [Use a music sleep timer on Android](https://nextflow-apps.com/articles/how-to-use-a-music-sleep-timer-on-android/)
+- [Block distracting apps on Android](https://nextflow-apps.com/articles/how-to-block-distracting-apps-on-android/)
+- [Reduce doomscrolling on Android](https://nextflow-apps.com/articles/how-to-reduce-doomscrolling-on-android/)
+- [Stop scrolling at night](https://nextflow-apps.com/articles/how-to-stop-scrolling-at-night/)
+- [Use Pomodoro for studying](https://nextflow-apps.com/articles/how-to-use-pomodoro-for-studying/)
+- [Why do I forget what I study?](https://nextflow-apps.com/articles/why-do-i-forget-what-i-study/)
+
+## Contact
+
+- support@nextflow-apps.com
