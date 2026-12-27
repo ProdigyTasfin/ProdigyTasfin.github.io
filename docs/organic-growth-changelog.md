@@ -136,3 +136,9 @@ For every priority page, compare impressions, clicks, CTR, average position and 
 - New guide: `/articles/new-year-screen-time-resolution/` (Noctra). It owns the New Year intent; the detox plan stays the seven-day student plan.
 - Noctra's Christmas price for India was wrong on the page. It now shows ₹499.00, as in Google Play.
 - `data-show-from` and `data-show-until` hide a dated note outside its dates (`assets/js/site-2026.js`).
+
+# December 27, 2026: a Temvica guide for "why do I forget what I study"
+
+- Search Console, November 28 to December 25: 180 clicks, 24,604 impressions, position 6.7. Temvica topics brought 3 of the clicks.
+- New guide: `/articles/why-do-i-forget-what-i-study/` (Temvica). It owns the forgetting and active recall intent; the Pomodoro guide keeps timing and the phone guide keeps distraction.
+- The Temvica 4.0.0 film is on the Temvica page and in the guide. The YouTube player loads only after a click.

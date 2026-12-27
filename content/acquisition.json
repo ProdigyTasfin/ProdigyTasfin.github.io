@@ -105,6 +105,7 @@
     },
     "new-year-screen-time-resolution": {"app": "noctra", "intent": "new-year"},
     "how-to-stop-scrolling-at-night": {"app": "noctra", "intent": "night-scrolling"},
-    "how-to-study-without-checking-your-phone": {"app": "temvica", "intent": "study-without-phone"}
+    "how-to-study-without-checking-your-phone": {"app": "temvica", "intent": "study-without-phone"},
+    "why-do-i-forget-what-i-study": {"app": "temvica", "intent": "remember-what-you-study"}
   }
 }
