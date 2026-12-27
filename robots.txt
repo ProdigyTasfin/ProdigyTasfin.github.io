@@ -3,4 +3,28 @@ Allow: /
 Disallow: /private/
 Disallow: /draft/
 
+# AI search, assistants and AI crawlers are welcome to read, cite and suggest our pages.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: xAI-SearchBot
+User-agent: GrokBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: DuckAssistBot
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: MistralAI-User
+User-agent: CCBot
+Allow: /
+Disallow: /private/
+Disallow: /draft/
+
 Sitemap: https://nextflow-apps.com/sitemap.xml
