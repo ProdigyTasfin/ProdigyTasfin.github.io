@@ -39,3 +39,13 @@
 .pt-range{display:flex;justify-content:space-between;gap:12px;font-weight:600}
 .pt-range output{color:var(--nf-accent)}
 @media(max-width:760px){.pt-two,.pt-timer,.pt-fields{grid-template-columns:1fr}.pt-card h3{font-size:1.2rem}}
+/* Question and problem forms */
+.ask-form .pt-label{margin-bottom:16px}
+.ask-form textarea{width:100%;min-height:150px;padding:12px 14px;border:1px solid var(--nf-line-strong);border-radius:10px;background:var(--nf-bg);color:var(--nf-text);font:inherit;font-weight:400;line-height:1.6;resize:vertical}
+.ask-form input{font-weight:400}
+.ask-form textarea::placeholder{color:var(--nf-muted);opacity:1}
+.ask-form .ask-note{margin:16px 0 4px;font-size:.88rem}
+.ask-form .ask-status{margin:14px 0 0;color:var(--nf-text)}
+.ask-form .ask-status:empty{display:none}
+.ask-form button[disabled]{opacity:.6;cursor:default;transform:none}
+.ask-extra{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
