@@ -49,3 +49,4 @@
 .ask-form .ask-status:empty{display:none}
 .ask-form button[disabled]{opacity:.6;cursor:default;transform:none}
 .ask-extra{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ask-check:not(:empty){margin:12px 0 4px}
