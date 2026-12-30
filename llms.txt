@@ -7,6 +7,7 @@ All released apps are free to install from Google Play and have optional paid fe
 ## Apps
 
 - [HushFlow](https://nextflow-apps.com/hushflow/): Android music and podcast player for listening with the screen off, with a sleep timer, lyrics on supported tracks and an equalizer.
+- [Spotify vs HushFlow](https://nextflow-apps.com/hushflow/spotify-vs-hushflow/): Android music access, offline playback and a one-time versus recurring price calculator.
 - [Noctra](https://nextflow-apps.com/noctra/): Android app blocker that puts a 45-second pause before distracting apps, with app limits and focus sessions.
 - [Temvica](https://nextflow-apps.com/temvica/): Android study planner and Pomodoro timer with active recall and spaced review. Optional Premium adds AI study help on supported phones.
 - [Porai](https://nextflow-apps.com/porai/): tuition marketplace for Bangladesh, in development.
