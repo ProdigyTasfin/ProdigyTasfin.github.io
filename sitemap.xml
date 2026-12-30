@@ -1,24 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
     <loc>https://nextflow-apps.com/</loc>
     <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/recap-2026/three-month-milestone.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/recap-2026/hello-christmas-island.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/recap-2026/hello-nauru.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/recap-2026/visitor-universe.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/recap-2026/find-your-country.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/recap-2026/visitors-receipt.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/hushflow/gallery/hushflow-feature-graphic.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/noctra/gallery/noctra-feature-graphic.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/temvica/gallery/temvica-feature-graphic.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/recap-2026/downloads-by-country.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/recap-2026/noctra-400-downloads.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/recap-2026/temvica-one-page.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/recap-2026/porai-salvera.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/recap-2026/search-story-poster.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/recap-2026/wrapped-december-poster.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/recap-2026/recap-poster.webp</image:loc></image:image>
   </url>
 
   <url>
     <loc>https://nextflow-apps.com/hushflow/</loc>
     <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/hushflow/community/postcards/film.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/hushflow/gallery/hushflow-feature-graphic.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/hushflow/gallery/hushflow-1-screen-off.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/hushflow/gallery/hushflow-2-home.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/hushflow/gallery/hushflow-3-read-along.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/hushflow/gallery/hushflow-4-chapters.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/hushflow/gallery/hushflow-5-audio-settings.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/hushflow/gallery/hushflow-6-languages.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/hushflow/gallery/hushflow-7-drive-focus.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/hushflow/gallery/hushflow-8-sleep.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/hushflow/holiday/hushflow-holiday-short-2026-poster.webp</image:loc></image:image>
   </url>
 
   <url>
     <loc>https://nextflow-apps.com/hushflow/spotify-vs-hushflow/</loc>
     <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/hushflow/spotify-vs-hushflow/headphones.jpg</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/hushflow/spotify-vs-hushflow/travel.jpg</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/hushflow/spotify-vs-hushflow/cost.jpg</image:loc></image:image>
   </url>
 
   <url>
     <loc>https://nextflow-apps.com/hushflow/community/</loc>
     <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/hushflow/community/postcards/minneapolis.jpg</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/hushflow/community/postcards/salisbury.jpg</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/hushflow/community/postcards/south-farmingdale.jpg</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/hushflow/community/postcards/central-delhi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/hushflow/community/postcards/singapore.jpg</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/hushflow/community/postcards/tel-aviv.jpg</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/hushflow/community/postcards/dhaka.jpg</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/hushflow/community/postcards/five-stars.jpg</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/hushflow/community/postcards/film.webp</image:loc></image:image>
   </url>
 
   <url>
@@ -28,11 +67,22 @@
   <url>
     <loc>https://nextflow-apps.com/noctra/</loc>
     <lastmod>2026-12-25</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/noctra/gallery/noctra-feature-graphic.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/noctra/gallery/noctra-1-pause.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/noctra/gallery/noctra-2-apps.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/noctra/gallery/noctra-3-home.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/noctra/gallery/noctra-4-boredombox.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/noctra/gallery/noctra-5-rooms.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/noctra/gallery/noctra-6-sentinel.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/noctra/gallery/noctra-7-adultshield.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/noctra/gallery/noctra-8-stats.webp</image:loc></image:image>
   </url>
 
   <url>
     <loc>https://nextflow-apps.com/noctra/november-reset/</loc>
     <lastmod>2026-10-23</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-noctra-november-reset-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-noctra-november-progress-1440.webp</image:loc></image:image>
   </url>
 
   <url>
@@ -46,6 +96,19 @@
   <url>
     <loc>https://nextflow-apps.com/temvica/</loc>
     <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/temvica/whats-new/temvica-4-film-poster.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/temvica/whats-new/temvica-4-friends.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/temvica/whats-new/temvica-4-parent.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/temvica/whats-new/temvica-4-teacher.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/temvica/gallery/temvica-feature-graphic.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/temvica/gallery/temvica-1-timer.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/temvica/gallery/temvica-2-today.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/temvica/gallery/temvica-3-planner.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/temvica/gallery/temvica-4-tasks.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/temvica/gallery/temvica-5-modes.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/temvica/gallery/temvica-6-sounds.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/temvica/gallery/temvica-7-notes.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/temvica/gallery/temvica-8-quiz.webp</image:loc></image:image>
   </url>
 
   <url>
@@ -59,51 +122,87 @@
   <url>
     <loc>https://nextflow-apps.com/articles/</loc>
     <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-play-audio-with-screen-off-android-audio-playing-screen-off-android-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-use-a-music-sleep-timer-on-android-music-sleep-timer-android-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/articles-no-goon-november-no-nut-november-2026-nnn-digital-boundaries-946.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-block-distracting-apps-on-android-block-distracting-apps-android-941.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-reduce-doomscrolling-on-android-doomscrolling-at-night-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-digital-detox-plan-for-students-student-digital-detox-plan-1024.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-use-pomodoro-for-studying-pomodoro-technique-studying-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-pomodoro-timer-for-coding-pomodoro-coding-session-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-block-distracting-apps-on-android-phone-away-from-workspace-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-reduce-doomscrolling-on-android-phone-away-from-desk-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-why-do-i-forget-what-i-study-blank-exam-page-1440.webp</image:loc></image:image>
   </url>
 
   <url>
     <loc>https://nextflow-apps.com/articles/how-to-remove-porn-addiction/</loc>
     <lastmod>2026-10-07</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-block-distracting-apps-on-android-phone-away-from-workspace-1440.webp</image:loc></image:image>
   </url>
 
   <url>
     <loc>https://nextflow-apps.com/articles/no-goon-november-no-nut-november-2026/</loc>
     <lastmod>2026-10-23</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/articles-no-goon-november-no-nut-november-2026-nnn-digital-boundaries-946.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/articles-no-goon-november-no-nut-november-2026-digital-habit-boundary-946.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/articles-no-goon-november-no-nut-november-2026-no-goon-november-noctra-poster-711.webp</image:loc></image:image>
   </url>
 
   <url>
     <loc>https://nextflow-apps.com/articles/how-to-reduce-doomscrolling-on-android/</loc>
     <lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-reduce-doomscrolling-on-android-doomscrolling-at-night-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-reduce-doomscrolling-on-android-android-digital-wellbeing-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-reduce-doomscrolling-on-android-phone-away-from-desk-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-reduce-doomscrolling-on-android-noctra-app-blocker-1080.webp</image:loc></image:image>
   </url>
 
   <url>
     <loc>https://nextflow-apps.com/articles/how-to-block-distracting-apps-on-android/</loc>
     <lastmod>2026-10-07</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-block-distracting-apps-on-android-block-distracting-apps-android-941.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-block-distracting-apps-on-android-android-focus-mode-803.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-block-distracting-apps-on-android-phone-away-from-workspace-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-block-distracting-apps-on-android-noctra-digital-detox-941.webp</image:loc></image:image>
   </url>
 
   <url>
     <loc>https://nextflow-apps.com/articles/digital-detox-plan-for-students/</loc>
     <lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-digital-detox-plan-for-students-student-digital-detox-plan-1024.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-digital-detox-plan-for-students-noctra-student-focus-1440.webp</image:loc></image:image>
   </url>
 
   <url>
     <loc>https://nextflow-apps.com/articles/how-to-play-audio-with-screen-off-android/</loc>
     <lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-play-audio-with-screen-off-android-audio-playing-screen-off-android-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-play-audio-with-screen-off-android-android-lock-screen-media-controls-941.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-play-audio-with-screen-off-android-hushflow-background-playback-1440.webp</image:loc></image:image>
   </url>
 
   <url>
     <loc>https://nextflow-apps.com/articles/how-to-use-a-music-sleep-timer-on-android/</loc>
     <lastmod>2026-12-25</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-use-a-music-sleep-timer-on-android-music-sleep-timer-android-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-use-a-music-sleep-timer-on-android-hushflow-sleep-timer-1440.webp</image:loc></image:image>
   </url>
 
   <url>
     <loc>https://nextflow-apps.com/articles/how-to-use-pomodoro-for-studying/</loc>
     <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-use-pomodoro-for-studying-pomodoro-technique-studying-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-use-pomodoro-for-studying-temvica-pomodoro-timer-1440.webp</image:loc></image:image>
   </url>
 
   <url>
     <loc>https://nextflow-apps.com/articles/pomodoro-timer-for-coding/</loc>
     <lastmod>2026-10-07</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-pomodoro-timer-for-coding-pomodoro-coding-session-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-pomodoro-timer-for-coding-coding-session-plan-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-pomodoro-timer-for-coding-developer-pomodoro-break-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-pomodoro-timer-for-coding-temvica-coding-timer-1440.webp</image:loc></image:image>
   </url>
 
   <url>
@@ -143,6 +242,7 @@
   <url>
     <loc>https://nextflow-apps.com/salvera/</loc>
     <lastmod>2026-10-20</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/salvera/logo-384.png</image:loc></image:image>
   </url>
 
   <url>
@@ -166,7 +266,9 @@
   </url>
 
   <url><loc>https://nextflow-apps.com/porai/</loc>
-    <lastmod>2026-12-23</lastmod></url>
+    <lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/porai/brand-logo.webp</image:loc></image:image>
+  </url>
   <url><loc>https://nextflow-apps.com/porai/terms.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://nextflow-apps.com/porai/privacy-policy.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://nextflow-apps.com/porai/refund-policy.html</loc><lastmod>2026-12-19</lastmod></url>
@@ -176,20 +278,25 @@
   <url>
     <loc>https://nextflow-apps.com/articles/how-to-stop-scrolling-at-night/</loc>
     <lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-reduce-doomscrolling-on-android-doomscrolling-at-night-1440.webp</image:loc></image:image>
   </url>
 
   <url>
     <loc>https://nextflow-apps.com/articles/how-to-study-without-checking-your-phone/</loc>
     <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-reduce-doomscrolling-on-android-phone-away-from-desk-1440.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://nextflow-apps.com/articles/new-year-screen-time-resolution/</loc>
     <lastmod>2026-12-25</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-reduce-doomscrolling-on-android-phone-away-from-desk-1440.webp</image:loc></image:image>
   </url>
 
   <url>
     <loc>https://nextflow-apps.com/articles/why-do-i-forget-what-i-study/</loc>
     <lastmod>2026-12-27</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-why-do-i-forget-what-i-study-blank-exam-page-1440.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/temvica/whats-new/temvica-4-film-poster.webp</image:loc></image:image>
   </url>
 
 </urlset>
