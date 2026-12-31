@@ -106,6 +106,10 @@
     "new-year-screen-time-resolution": {"app": "noctra", "intent": "new-year"},
     "how-to-stop-scrolling-at-night": {"app": "noctra", "intent": "night-scrolling"},
     "how-to-study-without-checking-your-phone": {"app": "temvica", "intent": "study-without-phone"},
-    "why-do-i-forget-what-i-study": {"app": "temvica", "intent": "remember-what-you-study"}
+    "why-do-i-forget-what-i-study": {"app": "temvica", "intent": "remember-what-you-study"},
+    "music-app-without-wifi": {"app": "hushflow", "intent": "offline-music"},
+    "why-does-my-music-keep-pausing": {"app": "hushflow", "intent": "music-pausing"},
+    "how-to-block-youtube-shorts-on-android": {"app": "noctra", "intent": "block-shorts"},
+    "how-to-study-for-exams": {"app": "temvica", "intent": "exam-schedule"}
   }
 }

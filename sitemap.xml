@@ -66,7 +66,7 @@
 
   <url>
     <loc>https://nextflow-apps.com/noctra/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://nextflow-apps.com/assets/noctra/gallery/noctra-feature-graphic.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/noctra/gallery/noctra-1-pause.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/noctra/gallery/noctra-2-apps.webp</image:loc></image:image>
@@ -95,7 +95,7 @@
 
   <url>
     <loc>https://nextflow-apps.com/temvica/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://nextflow-apps.com/assets/temvica/whats-new/temvica-4-film-poster.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/temvica/whats-new/temvica-4-friends.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/temvica/whats-new/temvica-4-parent.webp</image:loc></image:image>
@@ -121,7 +121,7 @@
 
   <url>
     <loc>https://nextflow-apps.com/articles/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-play-audio-with-screen-off-android-audio-playing-screen-off-android-1440.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-use-a-music-sleep-timer-on-android-music-sleep-timer-android-1440.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/responsive/articles-no-goon-november-no-nut-november-2026-nnn-digital-boundaries-946.webp</image:loc></image:image>
@@ -151,7 +151,7 @@
 
   <url>
     <loc>https://nextflow-apps.com/articles/how-to-reduce-doomscrolling-on-android/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-reduce-doomscrolling-on-android-doomscrolling-at-night-1440.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-reduce-doomscrolling-on-android-android-digital-wellbeing-1440.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-reduce-doomscrolling-on-android-phone-away-from-desk-1440.webp</image:loc></image:image>
@@ -160,7 +160,7 @@
 
   <url>
     <loc>https://nextflow-apps.com/articles/how-to-block-distracting-apps-on-android/</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-block-distracting-apps-on-android-block-distracting-apps-android-941.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-block-distracting-apps-on-android-android-focus-mode-803.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-block-distracting-apps-on-android-phone-away-from-workspace-1440.webp</image:loc></image:image>
@@ -176,7 +176,7 @@
 
   <url>
     <loc>https://nextflow-apps.com/articles/how-to-play-audio-with-screen-off-android/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-play-audio-with-screen-off-android-audio-playing-screen-off-android-1440.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-play-audio-with-screen-off-android-android-lock-screen-media-controls-941.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-play-audio-with-screen-off-android-hushflow-background-playback-1440.webp</image:loc></image:image>
@@ -191,7 +191,7 @@
 
   <url>
     <loc>https://nextflow-apps.com/articles/how-to-use-pomodoro-for-studying/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-use-pomodoro-for-studying-pomodoro-technique-studying-1440.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-use-pomodoro-for-studying-temvica-pomodoro-timer-1440.webp</image:loc></image:image>
   </url>
@@ -294,9 +294,29 @@
 
   <url>
     <loc>https://nextflow-apps.com/articles/why-do-i-forget-what-i-study/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-why-do-i-forget-what-i-study-blank-exam-page-1440.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/temvica/whats-new/temvica-4-film-poster.webp</image:loc></image:image>
   </url>
 
+  <url>
+    <loc>https://nextflow-apps.com/articles/music-app-without-wifi/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-music-app-without-wifi-no-wifi-still-playing-1440.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nextflow-apps.com/articles/why-does-my-music-keep-pausing/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-why-does-my-music-keep-pausing-phone-and-headphones-1440.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nextflow-apps.com/articles/how-to-block-youtube-shorts-on-android/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-block-youtube-shorts-on-android-pause-before-youtube-1440.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://nextflow-apps.com/articles/how-to-study-for-exams/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image><image:loc>https://nextflow-apps.com/assets/responsive/assets-articles-how-to-study-for-exams-study-plan-on-desk-1440.webp</image:loc></image:image>
+  </url>
 </urlset>

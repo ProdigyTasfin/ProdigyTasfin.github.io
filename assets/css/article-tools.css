@@ -11,4 +11,7 @@
 .tool-plan time{font-weight:700;color:var(--nf-text);font-variant-numeric:tabular-nums}
 .tool-plan .is-phone{border-radius:9px;background:var(--nf-accent-soft);color:var(--nf-text);font-weight:600}
 .article-content .tool-note{margin:12px 0 0;font-size:.9rem}
+.exam-plan{max-height:26rem;overflow:auto;border-bottom:1px solid var(--nf-line-strong)}
+.article-tool .btn{margin-top:14px}
+.article-tool [hidden]{display:none}
 @media(max-width:600px){.tool-fields{grid-template-columns:1fr}}

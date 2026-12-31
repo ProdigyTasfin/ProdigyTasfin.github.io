@@ -27,6 +27,10 @@ All released apps are free to install from Google Play and have optional paid fe
 - [Stop scrolling at night](https://nextflow-apps.com/articles/how-to-stop-scrolling-at-night/)
 - [Use Pomodoro for studying](https://nextflow-apps.com/articles/how-to-use-pomodoro-for-studying/)
 - [Why do I forget what I study?](https://nextflow-apps.com/articles/why-do-i-forget-what-i-study/)
+- [Listen to music without WiFi on Android](https://nextflow-apps.com/articles/music-app-without-wifi/)
+- [Why does my music keep pausing?](https://nextflow-apps.com/articles/why-does-my-music-keep-pausing/)
+- [Block YouTube Shorts on Android](https://nextflow-apps.com/articles/how-to-block-youtube-shorts-on-android/)
+- [Study for exams, with a free schedule maker](https://nextflow-apps.com/articles/how-to-study-for-exams/)
 
 ## Contact
 
