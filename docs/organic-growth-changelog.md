@@ -142,3 +142,11 @@ For every priority page, compare impressions, clicks, CTR, average position and 
 - Search Console, November 28 to December 25: 180 clicks, 24,604 impressions, position 6.7. Temvica topics brought 3 of the clicks.
 - New guide: `/articles/why-do-i-forget-what-i-study/` (Temvica). It owns the forgetting and active recall intent; the Pomodoro guide keeps timing and the phone guide keeps distraction.
 - The Temvica 4.0.0 film is on the Temvica page and in the guide. The YouTube player loads only after a click.
+
+# December 31, 2026: four guides for searches the site did not cover
+
+- Google Keyword Planner, United States, December 2025 to November 2026 (ranges only). "play music with screen off", the main ranking topic, is 10-100 searches a month. "cancel spotify premium" is 10K-100K. "is spotify premium worth it", "music app without wifi", "why does my music keep pausing", "spotify keeps pausing", "how to block youtube shorts", "how to study for exams" and "study timer" are 1K-10K each.
+- New guides: `/articles/music-app-without-wifi/` and `/articles/why-does-my-music-keep-pausing/` (HushFlow), `/articles/how-to-block-youtube-shorts-on-android/` (Noctra) and `/articles/how-to-study-for-exams/` (Temvica).
+- The screen-off guide keeps "music stops when locked" and brand steps. The pausing guide covers every other moment and links back.
+- `assets/js/article-tools.js` adds an offline storage calculator and an exam schedule maker. They store and send nothing.
+- `/hushflow/spotify-vs-hushflow/` now answers "is Spotify Premium worth it" and "how to cancel", and describes its two videos in structured data.
