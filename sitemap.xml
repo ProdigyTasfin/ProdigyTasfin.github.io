@@ -1,15 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
     <loc>https://nextflow-apps.com/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://nextflow-apps.com/assets/media/world-2027/nextflow-world-reel.jpg</video:thumbnail_loc>
+      <video:title>Small studio. Whole world. | NextFlow Apps 2026 world reel</video:title>
+      <video:description>Follow a paper plane through 30 stops on the globe. NextFlow Apps recorded 14,200 website visitors in one month and 101,865 Google Search appearances in 12 months.</video:description>
+      <video:content_loc>https://nextflow-apps.com/assets/media/world-2027/nextflow-world-reel.mp4</video:content_loc>
+      <video:duration>93</video:duration>
+    </video:video>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/01-search-102k.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/02-amsterdam-to-beijing.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/03-sixteen-places.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/04-united-states.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/05-app-downloads.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/06-burundi.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/07-monthly-visitors.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/08-christmas-island.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/09-hushflow.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/10-noctra.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/11-temvica.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/12-porai-salvera.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/media/world-2027/01-hello-world.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/media/one-idea-2027/02-one-record.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/media/one-idea-2027/03-the-pie.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/media/one-idea-2027/04-one-window.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/media/one-idea-2027/05-seen-once.webp</image:loc></image:image>
-    <image:image><image:loc>https://nextflow-apps.com/assets/media/one-idea-2027/06-jamdani.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/media/one-idea-2027/07-tea-break.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/media/one-idea-2027/08-third-bird.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/hushflow/gallery/hushflow-feature-graphic.webp</image:loc></image:image>
