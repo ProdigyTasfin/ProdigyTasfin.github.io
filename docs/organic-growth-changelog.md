@@ -150,3 +150,11 @@ For every priority page, compare impressions, clicks, CTR, average position and 
 - The screen-off guide keeps "music stops when locked" and brand steps. The pausing guide covers every other moment and links back.
 - `assets/js/article-tools.js` adds an offline storage calculator and an exam schedule maker. They store and send nothing.
 - `/hushflow/spotify-vs-hushflow/` now answers "is Spotify Premium worth it" and "how to cancel", and describes its two videos in structured data.
+
+# January 1, 2027: country figures updated
+
+- Homepage Google figures now use the owner's Search Console export by country: 101,865 appearances in the last 12 months across 213 countries and regions (two more appearances have no known region). These are impressions, not visitors.
+- The country lookup now gives the exact figure for all 213 places.
+- The constellation labelled its shares "visits", but its nine countries are the Search Console top nine, not the Cloudflare ones. It now shows Google Search shares from the same export and says so. Download shares are unchanged (December 2026).
+- The 94,792 and 664 figures stay beside the December video, with their dates (22 July to 20 December 2026).
+- Cloudflare request-based country counts are not published because they include automated traffic.
