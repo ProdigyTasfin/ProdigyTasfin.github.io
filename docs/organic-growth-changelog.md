@@ -178,3 +178,9 @@ For every priority page, compare impressions, clicks, CTR, average position and 
 - The country section, share chart and country search now lead with Google Search appearances. Cloudflare figures follow.
 - The 14,200 figure is now called page views. The Cloudflare dashboard lists those country numbers under "Pageviews by country"; the earlier "visitors" label was wrong.
 - "12 months" became "July to December 2026" on the page, in the reel and on six posters. The site began in July.
+
+# January 2, 2027: a 3D globe, and one country list
+
+- `assets/js/globe.js` draws an interactive globe with a gold dot for each of the 213 places where Google showed us. It needs no library. The earth picture is NASA Blue Marble (public domain).
+- The globe turns to the visitor's country and greets them, with the three Google Play links beside it. The country comes from `/cdn-cgi/trace` on our own domain; the page uses it once and stores or sends nothing. Clicks carry `cta_location: globe`.
+- The Cloudflare country list, its table column and its constellation tab are gone. The table now lists the 213 Google places. The old country box moved into the globe's search.
