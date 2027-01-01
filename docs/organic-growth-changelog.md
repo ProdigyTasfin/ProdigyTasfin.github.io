@@ -158,3 +158,9 @@ For every priority page, compare impressions, clicks, CTR, average position and 
 - The constellation labelled its shares "visits", but its nine countries are the Search Console top nine, not the Cloudflare ones. It now shows Google Search shares from the same export and says so. Download shares are unchanged (December 2026).
 - The 94,792 and 664 figures stay beside the December video, with their dates (22 July to 20 December 2026).
 - Cloudflare request-based country counts are not published because they include automated traffic.
+
+# January 1, 2027: one idea for each poster
+
+- The homepage gallery keeps the "Hello, World!" cover and adds seven posters in `assets/media/one-idea-2027/`. Each one shows a single figure, and the number of marks is the data.
+- The ten travel prints with country tables left the gallery. Their files stay in `assets/media/world-2027/`. All 67 goals remain in the homepage table and the country search.
+- `.claude/skills/nextflow-posters/` holds the rules, fonts and the script that draws the posters.
