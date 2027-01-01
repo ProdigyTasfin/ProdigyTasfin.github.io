@@ -23,6 +23,18 @@ Reject an idea if the picture would look the same with a different number.
 - Say which period a figure covers. Label a goal as a goal.
 - Put full country lists in the homepage tables and the country search, not on a poster.
 
+## One dataset
+
+Use these figures on the page, posters and videos. Do not publish projections as results.
+
+- 31,962 website visitors in 2026 (Cloudflare unique visitors, 26 July to 31 December)
+- 14,200 website visitors in one month, from 67 countries and regions
+- 101,865 times on Google Search, in 213 countries and regions
+- 950+ app downloads
+- 2027 goal: 250,000 website visitors, counted from 1 January 2027
+
+On public pages, give a short source line and no method notes.
+
 ## Look
 
 - 1080 x 1350. One strong ground colour for each poster, and no two neighbours alike.

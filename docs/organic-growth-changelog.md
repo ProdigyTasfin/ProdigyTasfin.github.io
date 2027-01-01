@@ -164,3 +164,11 @@ For every priority page, compare impressions, clicks, CTR, average position and 
 - The homepage gallery keeps the "Hello, World!" cover and adds seven posters in `assets/media/one-idea-2027/`. Each one shows a single figure, and the number of marks is the data.
 - The ten travel prints with country tables left the gallery. Their files stay in `assets/media/world-2027/`. All 67 goals remain in the homepage table and the country search.
 - `.claude/skills/nextflow-posters/` holds the rules, fonts and the script that draws the posters.
+
+# January 2, 2027: one dataset across the homepage
+
+- The homepage, posters and reel now share one set of figures. The 255,600 estimate (one month x 12, plus 50%) is gone because no poster or video used it and Cloudflare holds the measured total.
+- Cloudflare counted 31,962 unique visitors from 26 July to 31 December 2026. By month: July 1,321 (six days), August 4,871, September 5,718, October 7,616, November 8,558, December 11,680. Cloudflare counts can include automated traffic.
+- The country table shows visitors in one month and Google Search appearances, so places missing from one source still appear.
+- The window print left the archive because it used a shorter period. Its file stays in the repository.
+- The 2027 goal is 250,000 website visitors, counted from 1 January 2027.
