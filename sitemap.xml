@@ -11,6 +11,18 @@
       <video:content_loc>https://nextflow-apps.com/assets/media/world-2027/nextflow-world-reel.mp4</video:content_loc>
       <video:duration>93</video:duration>
     </video:video>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/01-search-102k.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/02-amsterdam-to-beijing.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/03-bangladesh.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/04-united-states.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/05-app-downloads.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/06-burundi.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/07-monthly-visitors.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/08-christmas-island.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/09-hushflow.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/10-noctra.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/11-temvica.webp</image:loc></image:image>
+    <image:image><image:loc>https://nextflow-apps.com/assets/media/nextflow-2026/12-porai-salvera.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/media/world-2027/01-hello-world.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/media/one-idea-2027/02-one-record.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/media/one-idea-2027/03-the-pie.webp</image:loc></image:image>
