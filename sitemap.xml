@@ -1,9 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
     <loc>https://nextflow-apps.com/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://nextflow-apps.com/assets/media/world-2027/nextflow-world-reel.jpg</video:thumbnail_loc>
+      <video:title>Small studio. Whole world. | NextFlow Apps 2026 world reel</video:title>
+      <video:description>Follow a paper plane through 30 stops on the globe. NextFlow Apps recorded 14,200 website visitors in one month and 101,865 Google Search appearances in 12 months.</video:description>
+      <video:content_loc>https://nextflow-apps.com/assets/media/world-2027/nextflow-world-reel.mp4</video:content_loc>
+      <video:duration>93</video:duration>
+    </video:video>
     <image:image><image:loc>https://nextflow-apps.com/assets/media/world-2027/01-hello-world.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/media/one-idea-2027/02-one-record.webp</image:loc></image:image>
     <image:image><image:loc>https://nextflow-apps.com/assets/media/one-idea-2027/03-the-pie.webp</image:loc></image:image>
