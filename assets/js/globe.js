@@ -51,8 +51,32 @@ void main(){
       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([20, 60, 130, 255]));
     }
   }
+  // Without WebGL 2, the same picture is drawn pixel by pixel at a lower resolution.
+  let soft = null;
+  const paint = () => {
+    const { px, tw, th, n, cv, cx, im } = soft, R = n / 2, out = im.data, s = Math.sin(view.lat * rad), k = Math.cos(view.lat * rad), turn = view.lon / 360 + .5;
+    for (let j = 0, o = 0; j < n; j++) for (let i = 0; i < n; i++, o += 4) {
+      const x = (i + .5 - R) / R, y = (R - j - .5) / R, q = x * x + y * y;
+      if (q > 1) { out[o + 3] = 0; continue; }
+      const z = Math.sqrt(1 - q), wy = y * k + z * s, wz = z * k - y * s;
+      let u = turn + Math.atan2(x, wz) / 6.2831853; u -= Math.floor(u);
+      const t = (Math.min(th - 1, (.5 - Math.asin(clamp(wy, -1, 1)) / Math.PI) * th | 0) * tw + Math.min(tw - 1, u * tw | 0)) * 4, e = (1 - z) ** 3 * .55, l = .8 + .26 * z;
+      out[o] = (px[t] * (1 - e) + 115 * e) * l; out[o + 1] = (px[t + 1] * (1 - e) + 178 * e) * l; out[o + 2] = (px[t + 2] * (1 - e) + 255 * e) * l; out[o + 3] = 255;
+    }
+    cx.putImageData(im, 0, 0);
+    const r = radius(); ctx.drawImage(cv, W / 2 - r, H / 2 - r, r * 2, r * 2);
+  };
   const loadEarth = () => {
-    if (!U) return;
+    if (!U) {
+      const img = new Image();
+      img.onload = () => {
+        const tw = 1024, th = 512, n = 420, a = Object.assign(document.createElement('canvas'), { width: tw, height: th }), ax = a.getContext('2d'), cv = Object.assign(document.createElement('canvas'), { width: n, height: n }), cx = cv.getContext('2d');
+        ax.drawImage(img, 0, 0, tw, th); soft = { px: ax.getImageData(0, 0, tw, th).data, tw, th, n, cv, cx, im: cx.createImageData(n, n) };
+        seen && draw(performance.now());
+      };
+      img.src = '/assets/media/globe/earth-2048.webp';
+      return;
+    }
     const small = stage.clientWidth * Math.min(devicePixelRatio || 1, 2) < 900 || (navigator.connection && navigator.connection.saveData) || gl.getParameter(gl.MAX_TEXTURE_SIZE) < 4096;
     const img = new Image();
     img.decoding = 'async';
@@ -103,7 +127,7 @@ void main(){
       gl.drawArrays(gl.TRIANGLES, 0, 3);
     }
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
-    if (!U) { ctx.fillStyle = '#1c4f9c'; ctx.beginPath(); ctx.arc(W / 2, H / 2, radius(), 0, 7); ctx.fill(); }
+    if (!U) { ctx.fillStyle = '#1c4f9c'; ctx.beginPath(); ctx.arc(W / 2, H / 2, radius(), 0, 7); ctx.fill(); if (soft) paint(); }
     const grow = Math.sqrt(view.zoom) * clamp(W / 560, .62, 1);
     for (let i = places.length - 1; i >= 0; i--) {
       const p = places[i], [x, y, z] = project(p[2], p[3]);
@@ -234,4 +258,6 @@ void main(){
     seen = es[es.length - 1].isIntersecting; if (seen) { wake(); if (pending) { const go = pending; pending = null; setTimeout(go, 900); } } else if (frame) { cancelAnimationFrame(frame); frame = 0; }
   }, { threshold: .25 }).observe(stage);
   root.hidden = false;
+  // The panel is hidden until now, so a shared /#globe link needs this jump.
+  if (location.hash === '#globe') { const jump = () => root.scrollIntoView({ block: 'start' }); jump(); addEventListener('load', jump, { once: true }); }
 })();
