@@ -172,3 +172,9 @@ For every priority page, compare impressions, clicks, CTR, average position and 
 - The country table shows visitors in one month and Google Search appearances, so places missing from one source still appear.
 - The window print left the archive because it used a shorter period. Its file stays in the repository.
 - The 2027 goal is 250,000 website visitors, counted from 1 January 2027.
+
+# January 2, 2027: Google first, July to December 2026
+
+- The country section, share chart and country search now lead with Google Search appearances. Cloudflare figures follow.
+- The 14,200 figure is now called page views. The Cloudflare dashboard lists those country numbers under "Pageviews by country"; the earlier "visitors" label was wrong.
+- "12 months" became "July to December 2026" on the page, in the reel and on six posters. The site began in July.

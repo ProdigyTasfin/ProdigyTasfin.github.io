@@ -5,7 +5,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 W, H = 1080, 1350
 SITE = next((p for p in HERE.parents if (p / 'assets/js/home-2026.js').exists()), pathlib.Path('.'))
 SEEN = json.loads(re.search(r'const seen = (\{.*?\});', (SITE / 'assets/js/home-2026.js').read_text('utf8'))[1])
-TOTAL = 101865                       # Search Console, 12 months, includes 2 with no known region
+TOTAL = 101865                       # Search Console, July to December 2026, includes 2 with no known region
 IMPR, CLICKS = 94792, 664            # Search Console, 22 July to 20 December 2026
 NOW, GOAL = 14200, 21300             # Cloudflare monthly count, and the monthly goal
 DOWNLOADS = [('India', 28), ('United States', 25), ('Bangladesh', 10), ('Pakistan', 4), ('Brazil', 4), ('elsewhere', 29)]
@@ -52,7 +52,7 @@ def record():
     o += f'<g stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="{arm}" stroke="#1c1216" stroke-width="15" opacity=".4" transform="translate(8 14)"/><path d="{arm}" stroke="#fff3dc" stroke-width="14"/></g>'
     o += circ(1002, 92, 48, ink) + circ(1002, 92, 28, '#fff3dc') + circ(1002, 92, 9, '#d93b3b') + '<rect x="-34" y="-17" width="68" height="34" rx="6" fill="#d93b3b" stroke="#fff3dc" stroke-width="4" transform="translate(892 448) rotate(-41)"/>'
     o += title(64, 1152, ['The whole world on one record'], 64, ink)
-    o += note(64, 1206, ['One groove, shared by every place where Google showed us in 12 months.', 'The more often we appeared, the longer that place plays.'], ink, 26)
+    o += note(64, 1206, ['One groove for every place Google showed us, July to December 2026.', 'The more often we appeared, the longer that place plays.'], ink, 26)
     return f'<defs>{defs}</defs>' + o + sign(ink)
 
 # 2. The US share is the slice.
@@ -99,7 +99,7 @@ def pie():
     o += f'<g clip-path="url(#rest)">{body}</g>'
     o += f'<g transform="translate({dx} 0)"><path d="{wedge(cx, cy, R + 4, a0, a1)}" fill="#5c1712" opacity=".34" transform="translate(4 20)"/><g clip-path="url(#slice)">{body}</g></g>'
     o += title(64, 168, ['America took', '37% of the pie'], 128, red, .98)
-    o += note(64, 1263, ['37,662 of our 101,865 Google Search appearances', 'in the last 12 months were in the United States.'], '#5c1712', 28)
+    o += note(64, 1263, ['37,662 of our 101,865 Google Search appearances', 'from July to December 2026 were in the United States.'], '#5c1712', 28)
     return f'<defs>{defs}</defs>' + o + sign('#5c1712', y=1299)
 
 # 3. 143 windows, one lit: one click for every 143 appearances.
@@ -171,7 +171,7 @@ def stamps():
         return f'<g transform="translate({x} {y}) rotate({rot})" fill="none" stroke="#1b2346" stroke-width="3.6" opacity=".78"><circle r="{r}"/><circle r="{r - 22}"/>{s}<path id="pm{x}" d="M{-r + 15} 0A{r - 15} {r - 15} 0 0 1 {r - 15} 0" stroke="none"/><text font-family="Bric" font-weight="700" font-size="15" fill="#1b2346" stroke="none" text-anchor="middle"><textPath href="#pm{x}" startOffset="50%">NEXTFLOW APPS</textPath></text><text y="11" font-family="Bric" font-weight="700" font-size="31" fill="#1b2346" stroke="none" text-anchor="middle">1×</text></g>'
     o += mark(302, 424, 54, -10) + mark(778, 846, 54, 4)
     o += title(64, 150, ['Sixteen places', 'saw us once'], 116, '#ffd25e', .98)
-    o += note(64, 1262, ['Google showed us exactly one time in each of these', 'in the last 12 months. One stamp each.'], cream, 28)
+    o += note(64, 1262, ['Google showed us exactly one time in each of these', 'from July to December 2026. One stamp each.'], cream, 28)
     return o + sign('#ffd25e', y=1299)
 
 # 5. A woven flower for every Bangladesh appearance, set on the tersa diagonal.
@@ -199,7 +199,7 @@ def jamdani():
     border(352); border(1169); border(1223); assert made == n == 618, made; COUNTS['jamdani flowers'] = made
     o += f'<text x="60" y="230" font-family="Baloo" font-weight="700" font-size="222" fill="{gold}" letter-spacing="-4">৬১৮</text>'
     o += title(592, 104, ['flowers,', 'one for every', 'time Bangladesh', 'saw us'], 55, cream, 1.06)
-    o += rect(0, 1274, W, 76, bg) + note(64, 1318, ['Our Google Search appearances in 12 months, as jamdani'], cream, 25)
+    o += rect(0, 1274, W, 76, bg) + note(64, 1318, ['Google Search appearances, July to December 2026'], cream, 25)
     return o + sign(gold, y=1318)
 
 # 6. A hundred downloads as a hundred cups.
