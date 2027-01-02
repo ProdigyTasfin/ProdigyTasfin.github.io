@@ -440,19 +440,19 @@ td:last-child{background:color-mix(in srgb,var(--nf-accent-soft) 58%,var(--nf-ca
 <p class="small">Free with ads · Optional Premium · One-time Lifetime option</p>
 </div>
 <a class="art" href="travel.mp4" data-film aria-label="Watch the HushFlow offline listening demo, 67 seconds"><img src="headphones.jpg" fetchpriority="high" width="720" height="568" alt="Red over-ear headphones against a dark red background in the HushFlow listening demo">
-<span class="play"><b aria-hidden="true">▶</b><span><strong>Still playing in the tunnel.</strong><small>Offline demo &nbsp; / &nbsp; 1:07</small></span></span></a>
+<span class="play"><b aria-hidden="true">▶</b><span><strong>Still playing in the tunnel.</strong><small>2026 holiday demo (offer ended) &nbsp; / &nbsp; 1:07</small></span></span></a>
 </div></section>
 </div>
 <nav class="nf-jump" aria-label="On this page">
   <div class="container"><a href="#price">Cost calculator</a><a href="#compare">Features</a><a href="#worth-it">Is Premium worth it?</a><a href="#cancel">How to cancel</a><a href="#watch">Videos</a><a href="#faq">FAQ</a><a href="/hushflow/">HushFlow overview</a><a class="get" href="https://play.google.com/store/apps/details?id=com.tasfin.hushflow&amp;referrer=utm_source%3Dnextflow_site%26utm_medium%3Dorganic%26utm_campaign%3Dspotify_vs_hushflow%26utm_content%3Dtop" data-app="hushflow" data-event="product_google_play_click" data-cta-location="header">Get the app ↗</a></div>
 </nav>
-<aside class="band"><div class="container"><span id="offer" data-nosnippet>HushFlow Lifetime is a one-time in-app purchase where available.</span><a href="/hushflow/#plans">See HushFlow plans →</a></div></aside>
+<aside class="band"><div class="container"><span id="offer" data-nosnippet>Holiday offer ended. HushFlow Lifetime is US$79.99, paid once where available.</span><a href="/hushflow/#plans">See HushFlow plans →</a></div></aside>
 <section class="container split chunk" id="price"><div class="price-intro">
 <p class="label">US price comparison</p>
 <h2>What does a year of listening cost?</h2>
 </div><div class="price-copy">
 <p class="copy">Spotify Premium Individual at $12.99 a month comes to <strong>$155.88 for 12 paid months</strong>. HushFlow Lifetime unlocks Premium player features in one payment. It doesn’t include Spotify’s library.</p>
-<p class="copy" style="margin-top:16px" id="example" data-nosnippet>The calculator uses a $79.99 US Lifetime example. Enter the amount shown in your app to compare your own prices.</p>
+<p class="copy" style="margin-top:16px" id="example" data-nosnippet>The holiday offer has ended. The calculator uses the regular US Lifetime price of $79.99. Enter the amount shown in your app to compare your own prices.</p>
 <a href="https://play.google.com/store/apps/details?id=com.tasfin.hushflow&amp;referrer=utm_source%3Dnextflow_site%26utm_medium%3Dorganic%26utm_campaign%3Dspotify_vs_hushflow%26utm_content%3Dprice" data-app="hushflow" data-event="product_google_play_click" data-cta-location="calculator">Check your price in HushFlow ↗</a>
 <a class="back-plans" href="/hushflow/#plans">See HushFlow plans →</a></div>
 <div class="calc" role="group" data-nosnippet aria-label="Cost calculator">
@@ -499,10 +499,11 @@ td:last-child{background:color-mix(in srgb,var(--nf-accent-soft) 58%,var(--nf-ca
 <p style="margin-top:12px">No cancel button? Your plan may be billed by a phone or internet company. The Payment section of your plan page shows who to contact.</p></div></section>
 <section class="chunk" id="watch"><div class="container"><p class="label">Watch HushFlow in action</p>
 <h2>From the commute to the couch.</h2>
+<p data-nosnippet class="small">Archived promotional videos from the 2026 holiday offer. The US $24 offer ended January 2, 2027 at 00:00 UTC. Regular US Lifetime pricing is now $79.99. Check your local price in the app.</p>
 <div class="twins">
 <a class="film" href="travel.mp4" data-film><img loading="lazy" src="travel.jpg" width="480" height="854" alt="Red headphones above a crossed-out Wi-Fi icon in the HushFlow offline playback demo"><div><p class="label">Offline listening</p><h3>When the signal drops</h3><b>▶ &nbsp; Watch the trip · 1:07</b></div></a>
 <a class="film" href="cost.mp4" data-film><img loading="lazy" src="cost.jpg" width="480" height="854" alt="A phone showing recurring charges under the words “Cancel the bill, not the music”"><div><p class="label">Lifetime explained</p><h3>One payment or monthly?</h3><b>▶ &nbsp; Watch the comparison · 0:54</b></div></a>
-</div><p data-nosnippet class="small">These promotional videos show the 2026 holiday offer. The US $24 price applies only to eligible purchases before January 2, 2027 at 00:00 UTC. Check the current price and available content in the app.</p></div></section>
+</div></div></section>
 <section class="container split chunk faq" id="faq"><div><p class="label">Before you switch</p><h2>Try one song and one podcast.</h2>
 <p class="copy">Open HushFlow, find something you actually listen to, then lock your phone. Try the playback controls and the sleep timer before you decide whether Premium is worth it.</p>
 <a href="/articles/how-to-play-audio-with-screen-off-android/">Fix screen-off playback on Android →</a></div>
@@ -559,7 +560,8 @@ td:last-child{background:color-mix(in srgb,var(--nf-accent-soft) 58%,var(--nf-ca
 const byId=id=>document.getElementById(id);
 const monthly=byId('monthly'),once=byId('once'),buttons=[...document.querySelectorAll('[data-months]')];
 const money=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
-let months=12,defaultPrice=79.99;
+let months=12;
+const defaultPrice=79.99;
 function calculate(){
  const bad=[monthly,once].some(e=>e.value.trim()===''||!Number.isFinite(e.valueAsNumber)||!e.validity.valid);
  const a=Math.round(monthly.valueAsNumber*100)*months,b=Math.round(once.valueAsNumber*100);
@@ -571,19 +573,10 @@ function calculate(){
  const span=months/12+(months===12?' year':' years');
  byId('gap').textContent=bad?'Enter two nonnegative prices with up to two decimals.':a===b?'Same cost over '+span:dollars(Math.abs(a-b))+' less with '+(a>b?'HushFlow':'Spotify')+' over '+span;
 }
-function applyPrice(){
- const now=Date.now(),sale=now>=Date.parse('2026-12-25T14:00:00Z')&&now<Date.parse('2027-01-02T00:00:00Z');
- const follow=once.valueAsNumber===defaultPrice;
- defaultPrice=sale?24:79.99;
- if(follow && once.valueAsNumber!==defaultPrice)once.value=defaultPrice.toFixed(2);
- byId('offer').textContent=sale?'US holiday price: $24 once for eligible purchases through January 1, 2027 (UTC).':'HushFlow Lifetime is a one-time in-app purchase where available.';
- byId('example').textContent=sale?'Eligible US listeners can get HushFlow Lifetime for $24 instead of $79.99 until January 2, 2027 at 00:00 UTC. Confirm your price in Google Play.':'The calculator uses a $79.99 US Lifetime example. Enter the amount shown in your app to compare your own prices.';
- calculate();
-}
 buttons.forEach(b=>b.addEventListener('click',()=>{months=Number(b.dataset.months);buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));calculate()}));
 [once,monthly].forEach(e=>e.addEventListener('input',calculate));
 byId('reset').addEventListener('click',()=>{monthly.value='12.99';once.value=defaultPrice.toFixed(2);calculate()});
-applyPrice();window.addEventListener('pageshow',applyPrice);setInterval(applyPrice,60000);
+calculate();window.addEventListener('pageshow',calculate);
 const dlg=byId('viewer'),v=dlg.querySelector('video');
 if(dlg.showModal)document.querySelectorAll('[data-film]').forEach(a=>a.addEventListener('click',e=>{
  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
